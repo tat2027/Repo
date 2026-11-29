@@ -1487,16 +1487,16 @@
     "repositoryName": "CNC Repo (All Language)"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/ae902890efd4ca19/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/73a4a39480e0d4ca/Eclipsia.cs3",
     "status": 1,
-    "version": 17,
+    "version": 18,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1078434,
+    "fileSize": 1078437,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1505,7 +1505,7 @@
     ],
     "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ae902890efd4ca191cbf56764945ebc2eec05836b265ef68da4a0c0cfc7e5541",
+    "fileHash": "sha256-73a4a39480e0d4ca81b445ce560197f736983b33acd451e2c63b264b910c0dde",
     "repositoryName": "Eclipsia"
   },
   {
