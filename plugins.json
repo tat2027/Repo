@@ -1051,14 +1051,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
     "status": 1,
-    "version": 31,
+    "version": 36,
     "name": "Cinefreak",
     "internalName": "Cinefreak",
     "authors": [
       "Phisher98"
     ],
     "description": "Bangla/Hindi Movies/Series",
-    "fileSize": 294241,
+    "fileSize": 315716,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "bn",
     "tvTypes": [
@@ -1068,7 +1068,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/cinefreak.png",
     "apiVersion": 1,
-    "fileHash": "sha256-72b5d7ddd6a819f83610e0302e36ca3706821754700f90b14a0c2e4999c39c3b",
+    "fileHash": "sha256-4da7225d3dff5980440ef43da9367beb6eeceece30288990bca377ab7393b8d3",
     "repositoryName": "Phisher Repo"
   },
   {
@@ -1510,38 +1510,38 @@
     "repositoryName": "CNC Repo (All Language)"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/385c59fae49f1cfb/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/5be8362f60ee2ee2/Eclipsia.cs3",
     "status": 1,
-    "version": 22,
+    "version": 23,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1075964,
+    "fileSize": 1083452,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-385c59fae49f1cfbb7020bb62e579309736641d77743433f9e054f9421fd73e6",
+    "fileHash": "sha256-5be8362f60ee2ee299428d5aee75dd49ff8885a00ad529df59a08eba7f9d5356",
     "repositoryName": "Eclipsia"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/7ffce22c5c17c926/EclipsiaAnime.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/e05811469d5f8d0c/EclipsiaAnime.cs3",
     "status": 1,
-    "version": 13,
+    "version": 14,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 997256,
+    "fileSize": 1002974,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1549,31 +1549,31 @@
       "AnimeMovie",
       "OVA"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7ffce22c5c17c926161538831cc82d5192f8fc3891639e480f6442e96c112587",
+    "fileHash": "sha256-e05811469d5f8d0c0f46f17dccfa294135165ea9b7708103499bff4e1bc433b3",
     "repositoryName": "Eclipsia"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/1758b60e2025909a/EclipsiaBDIX.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/dcfea2263d27da7b/EclipsiaBDIX.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "EclipsiaBDIX",
     "internalName": "EclipsiaBDIX",
     "authors": [
       "Eclipsia"
     ],
     "description": "Bangladesh Only",
-    "fileSize": 849222,
+    "fileSize": 849987,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/113e041859b58540.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/113e041859b58540.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1758b60e2025909abacb22b9edc9eab140f706ab82cd0c48ecae0bf25244674e",
+    "fileHash": "sha256-dcfea2263d27da7b10f7fd6f6272206c3c527d1dc1dce8bf409f614f9fa7685c",
     "repositoryName": "Eclipsia"
   },
   {
@@ -2480,7 +2480,7 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/files/ac788dcd6aeb50fd/LiveSports.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "LiveSports",
     "internalName": "LiveSports",
     "authors": [
@@ -2493,7 +2493,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/1af19da1f4cde7ed.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/1af19da1f4cde7ed.png",
     "apiVersion": 1,
     "fileHash": "sha256-ac788dcd6aeb50fd3e15fcaf8ede1e775ecfdf4f8e8010b722c49a8d29d59f81",
     "repositoryName": "Eclipsia"
@@ -4281,6 +4281,27 @@
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/Tamilian.cs3",
     "name": "Tamilian",
     "repositoryName": "CNC Repo (All Language)"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "TamilMV",
+    "internalName": "TamilMV",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Tamil, Telugu, Hindi, Malayalam, Kannada & English movies (direct stream / magnet / torrent)",
+    "fileSize": 192814,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "ta",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-ebe07f0bd0d9e6a802ab1672c2944bcedd94603fb1772d746aab11c9345b3f24",
+    "repositoryName": "Phisher Repo"
   },
   {
     "version": 11,
