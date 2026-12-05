@@ -2170,16 +2170,16 @@
       "repositoryName": "AllForU"
     },
     {
-      "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/JioTVPlus.cs3",
+      "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/JioTV+.cs3",
       "status": 1,
       "version": 4,
-      "name": "JioTVPlus",
-      "internalName": "JioTVPlus",
+      "name": "JioTV+",
+      "internalName": "JioTV+",
       "authors": [
         "Xtron"
       ],
       "description": "JioTV+ Live TV",
-      "fileSize": 155697,
+      "fileSize": 155698,
       "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
       "language": "hi",
       "tvTypes": [
@@ -2187,7 +2187,7 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/JioTVPlus.png",
       "apiVersion": 1,
-      "fileHash": "sha256-4e26bb5a7c2d254575c113258e173c033b40e1e5f6ce8da030300a730d3f5f26",
+      "fileHash": "sha256-8c717227017b99c0ac670a9e2ac0616f8fd9e193f8c320087ce1e954f074ca62",
       "repositoryName": "Xtron Repo"
     },
     {
@@ -4293,14 +4293,14 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
       "status": 1,
-      "version": 1,
+      "version": 2,
       "name": "TamilMV",
       "internalName": "TamilMV",
       "authors": [
         "Phisher98"
       ],
       "description": "Tamil, Telugu, Hindi, Malayalam, Kannada & English movies (direct stream / magnet / torrent)",
-      "fileSize": 192814,
+      "fileSize": 195800,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "language": "ta",
       "tvTypes": [
@@ -4308,7 +4308,7 @@
       ],
       "iconUrl": "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png",
       "apiVersion": 1,
-      "fileHash": "sha256-ebe07f0bd0d9e6a802ab1672c2944bcedd94603fb1772d746aab11c9345b3f24",
+      "fileHash": "sha256-f15321bb962bdcbd5b4ed78f92a0718a78765b63d50b15558cf59977699f1072",
       "repositoryName": "Phisher Repo"
     },
     {
@@ -4888,14 +4888,14 @@
     {
       "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlay.cs3",
       "status": 1,
-      "version": 27,
+      "version": 28,
       "name": "XtronPlay",
       "internalName": "XtronPlay",
       "authors": [
         "Xtron"
       ],
       "description": "All-in-One Premium Stream Engine for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-      "fileSize": 207158,
+      "fileSize": 208070,
       "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
       "language": "hi",
       "tvTypes": [
@@ -4904,20 +4904,20 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlay.png",
       "apiVersion": 1,
-      "fileHash": "sha256-cd036d351d5531be54e1e602f35a8e6844d6dfd78543f1ea31985d26f6d15e10",
+      "fileHash": "sha256-81087bff7e843cc4b895131bd36abdb74c4e4f8e8e20b4947061ce527915ef12",
       "repositoryName": "Xtron Repo"
     },
     {
       "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlayMobile.cs3",
       "status": 1,
-      "version": 21,
+      "version": 23,
       "name": "XtronPlayMobile",
       "internalName": "XtronPlayMobile",
       "authors": [
         "Xtron"
       ],
       "description": "Premium Stream Engine (Mobile Version) for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-      "fileSize": 193883,
+      "fileSize": 193915,
       "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
       "language": "hi",
       "tvTypes": [
@@ -4926,7 +4926,7 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlayM.png",
       "apiVersion": 1,
-      "fileHash": "sha256-3591e8f1b58ad78b9cf8536058de665abbcc833ef3c67cc77ee9d8ca2303921b",
+      "fileHash": "sha256-f23a04c9229866eda38340758ecdd22bd3058c39260281decc707df8947f2f14",
       "repositoryName": "Xtron Repo"
     },
     {
