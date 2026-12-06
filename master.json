@@ -1,6 +1,6 @@
 {
   "name": "Unified CloudStream Master Repository",
-  "description": "Auto-merged master repository with 200+ extensions (223 extensions from 11 repositories)",
+  "description": "Auto-merged master repository with 200+ extensions (224 extensions from 11 repositories)",
   "manifestVersion": 2,
   "iconUrl": "https://raw.githubusercontent.com/LagradOst/CloudStream-3/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
   "pluginLists": [
@@ -4062,6 +4062,29 @@
       "repositoryName": "CNC Repo (All Language)"
     },
     {
+      "version": 6,
+      "internalName": "Stream4Liv",
+      "name": "Stream4Liv",
+      "pluginClassName": "com.allforu.Stream4LivPlugin",
+      "status": 1,
+      "apiVersion": 1,
+      "language": "en",
+      "authors": [
+        "AllForU"
+      ],
+      "tvTypes": [
+        "Live",
+        "Movie"
+      ],
+      "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v6.cs3",
+      "description": "Stream4Liv - Live TV + OTT with landscape cards, portrait OTT Movies, full category picker, Jio STB default, clearkey DASH/HLS",
+      "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/stream4liv.png",
+      "fileHash": "sha256-032071b298eebfac23771d160326d38d744f79157bf43f8af2e911b062798ef5",
+      "fileSize": 92201,
+      "repositoryName": "AllForU"
+    },
+    {
       "iconUrl": "https://play-lh.googleusercontent.com/7geBQBtW_yN70BU81Oi2SoZvYsj5VoYrI4FmUNdqWQlchtExJb7XE_1BQysGzgJ6mBU",
       "fileHash": "sha256-db03d09c0ad9035dd2ff0a174e15afde88eeca3f0984854fbcb13537d170ec44",
       "apiVersion": 1,
@@ -4087,7 +4110,7 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "status": 1,
-      "version": 732,
+      "version": 733,
       "name": "StreamPlay",
       "internalName": "StreamPlay",
       "authors": [
@@ -4095,7 +4118,7 @@
         "Hexated"
       ],
       "description": "#1 best extension based on MultiAPI",
-      "fileSize": 2446192,
+      "fileSize": 2452293,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "language": "en",
       "tvTypes": [
@@ -4108,7 +4131,7 @@
       ],
       "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
       "apiVersion": 1,
-      "fileHash": "sha256-e95434e2e9f3bb358bee76c6a6d365f005877169c926ccbc611d820c1cdc2bb1",
+      "fileHash": "sha256-115781607ee961ecdf4cf130a04dd2a698307b467160c4e259d3dfec4139390f",
       "repositoryName": "Phisher Repo"
     },
     {
