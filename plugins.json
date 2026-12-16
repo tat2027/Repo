@@ -68,7 +68,7 @@
     "repositoryName": "AllForU"
   },
   {
-    "version": 2,
+    "version": 9,
     "internalName": "AllTV4U",
     "name": "AllTV4U",
     "pluginClassName": "com.allforu.AllTv4uPlugin",
@@ -84,11 +84,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
-    "description": "AllTV4U - Premium Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v9.cs3",
+    "description": "AllTV4U - Multi-server Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/alltv4u.png",
-    "fileHash": "sha256-ad5a996b4486e326cc826703658a94bab76e1005d824e9a5610efeef022f200c",
-    "fileSize": 92586,
+    "fileHash": "sha256-98a20e751c211f6bef427fb4ece5640a0488117ab5d82395b6d877baa197fe1c",
+    "fileSize": 122740,
     "repositoryName": "AllForU"
   },
   {
@@ -1567,7 +1567,7 @@
       "Xtron"
     ],
     "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 165278,
+    "fileSize": 168467,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -1576,7 +1576,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/dudefilms.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c38605b482456d3b424c1825cb46656d5782ffe23ee12ff7dbc5c8d34e4618c2",
+    "fileHash": "sha256-93d82dec01873210d60e41f83c47bcf0cb9bbb97af1b156d69b44a9dcbbf21a5",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -1610,7 +1610,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1137981,
+    "fileSize": 1144389,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1619,7 +1619,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-50194cfdc3e161cdacfb15d3a5220863079cbca7e840b664377c4e9e9a0c78a3",
+    "fileHash": "sha256-7d1cbc6581fe70d999c411907fe7109923ee7d79596cc77b41980ebb6659ea2a",
     "repositoryName": "Eclipsia"
   },
   {
@@ -1965,7 +1965,7 @@
       "Xtron"
     ],
     "description": "Hdmovie2",
-    "fileSize": 159329,
+    "fileSize": 162637,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -1974,7 +1974,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/HDMovie2.png",
     "apiVersion": 1,
-    "fileHash": "sha256-301a62665551f50d9dd59a3837b3b0acd413d3a0c7d57347dfbf488bd9e48b5e",
+    "fileHash": "sha256-1664131ae6995f2cda0291e02dad0021bcf41736e1171297a83bbc452c8bc808",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -2286,7 +2286,7 @@
       "Xtron"
     ],
     "description": "JioTV+ Live TV",
-    "fileSize": 155698,
+    "fileSize": 159317,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -2294,7 +2294,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/JioTVPlus.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8c717227017b99c0ac670a9e2ac0616f8fd9e193f8c320087ce1e954f074ca62",
+    "fileHash": "sha256-ab9127f44a36ac1aca928e1832c5e0707a3b8adb12cbfedf9e2ad17308dc130f",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -2931,7 +2931,7 @@
       "Xtron"
     ],
     "description": "MovieBox- Movies and TV Series",
-    "fileSize": 168773,
+    "fileSize": 171995,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -2940,7 +2940,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/MovieBox.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5b9aea016e0dcb471415eba28064c0335bef276e6f86aae58e3254c1677876fb",
+    "fileHash": "sha256-f8dd20dc990ae20d57c3901efce40ab25104ca057b66fa718b3fe14d2deb5170",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -3045,7 +3045,7 @@
       ""
     ],
     "description": "Movies4u",
-    "fileSize": 164223,
+    "fileSize": 167580,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -3054,7 +3054,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/mrxtron/CloudStream-Extension/refs/heads/main/Files/Icons/movies4u.png",
     "apiVersion": 1,
-    "fileHash": "sha256-303bdd2aeeb998e2b9bb5c85163acb5d8d632e3d706fd20bad09ccc1abf803dc",
+    "fileHash": "sha256-a75152bde4d6d4d974e847a6496db74b54edffe7cf7db24e5646bc7df07729e7",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -3155,14 +3155,14 @@
   {
     "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/MultiMovies.cs3",
     "status": 1,
-    "version": 33,
+    "version": 35,
     "name": "MultiMovies",
     "internalName": "MultiMovies",
     "authors": [
       "Xtron"
     ],
     "description": "Indian Multi-language HD Provider",
-    "fileSize": 186956,
+    "fileSize": 205302,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -3172,7 +3172,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/MultiMoviesProvider.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d988eeb1a8c9bc007700af56999cbddbb7e43b43e3fccb534f69f01dad563913",
+    "fileHash": "sha256-db3f14a12ec6642ecfd5f2fab20eb767dd3de94a1b184cdfc21fb91227b98fc0",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -3838,7 +3838,7 @@
       "Xtron"
     ],
     "description": "Radio India Provider",
-    "fileSize": 133326,
+    "fileSize": 136880,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -3846,7 +3846,7 @@
     ],
     "iconUrl": "https://cdn.mytuner.mobi/static/ctr/icons/App_192x192/in.png",
     "apiVersion": 1,
-    "fileHash": "sha256-191b635b717a3a039e15b6350047282fee976be2e8ceed7361598a378dfefed4",
+    "fileHash": "sha256-43b2fe1022e4ab6dd3eb18803322d96d766b966a6a817531ea072f7f22e5a2ba",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -4770,7 +4770,7 @@
       "Xtron"
     ],
     "description": "(Includes RogMovies) Ultimate Portal for HD Movies & Web Series",
-    "fileSize": 182625,
+    "fileSize": 185911,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -4781,7 +4781,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/VegaMovies.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6faa225e033819cbd4e140c2e1e375bce5c78d0f5f00c3abb3357f3da2c425f5",
+    "fileHash": "sha256-80ae1e3ae7feab6aec0ac09315c78ac91ba67b15c5e5fb4996c5caa116c2e250",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -5044,7 +5044,7 @@
       "Xtron"
     ],
     "description": "Premium Hub for Movies, WebSeries & Anime/Cartoons.",
-    "fileSize": 221189,
+    "fileSize": 224699,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -5053,7 +5053,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtroHub.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d19dfdd2299f25ed7d48438a0fbe0215a01f3130a240e048cd5fd61fc2d79572",
+    "fileHash": "sha256-b00cb2aa9b799d9e9769de3a4232f377c92556dbbfdb18a3526bea60b7a9e3bf",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -5066,7 +5066,7 @@
       "Xtron"
     ],
     "description": "All-in-One Premium Stream Engine for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-    "fileSize": 207897,
+    "fileSize": 211188,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -5075,7 +5075,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0a9a25afc2182f1d5c54d19e091c834fa859b903cda2220584b23de9b39efa1b",
+    "fileHash": "sha256-719538bcfb3ad7ea7300d48a0c9b2054befe493e9580ac7f3961710fd9ece022",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -5088,7 +5088,7 @@
       "Xtron"
     ],
     "description": "Premium Stream Engine (Mobile Version) for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-    "fileSize": 193919,
+    "fileSize": 197595,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -5097,13 +5097,13 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlayM.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4fa59e2219890525f87deccd74ea1c168f1f6eb0a509eb1a373cb12f5702870b",
+    "fileHash": "sha256-f7c39b50cd6e539511822898ed31603e2bb764d1a8ccb14880ad7b97173f8cc7",
     "repositoryName": "Xtron Repo"
   },
   {
     "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronTV.cs3",
     "status": 1,
-    "version": 38,
+    "version": 39,
     "name": "XtronTV",
     "internalName": "XtronTV",
     "authors": [
@@ -5111,7 +5111,7 @@
       "parmod19"
     ],
     "description": "Ultimate hub for Indian Hindi Daily Soaps & Dramas",
-    "fileSize": 217905,
+    "fileSize": 224327,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -5119,7 +5119,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronTV.png",
     "apiVersion": 1,
-    "fileHash": "sha256-fd8d790503632102b0079230da6606111167f83051a22884ad6d9e0cccf51057",
+    "fileHash": "sha256-ea39202d9f2cac247bc482f6e52db8b7d0255784e1946c059e1c591f5f02503e",
     "repositoryName": "Xtron Repo"
   },
   {
