@@ -1100,7 +1100,7 @@
       "repositoryName": "AllForU"
     },
     {
-      "version": 4,
+      "version": 9,
       "internalName": "Cinebetix",
       "name": "Cinebetix",
       "pluginClassName": "com.allforu.CinebetixPlugin",
@@ -1118,11 +1118,11 @@
         "Live"
       ],
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v4.cs3",
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v9.cs3",
       "description": "Cinebetix - Peliculas, series, anime y TV en vivo (Latino) con filas por seccion, busqueda e infinite scroll",
       "iconUrl": "https://www.cinebetix.com/icon-512.png",
-      "fileHash": "sha256-439910b090018fd6a88c5b763d66d7cd2178c560913bf97e5561f6aecd1ee715",
-      "fileSize": 58838,
+      "fileHash": "sha256-cbdcca94a226830f183ca5e313d16fcce7125a982af58d798b9645789be9549b",
+      "fileSize": 79347,
       "repositoryName": "AllForU"
     },
     {
@@ -4245,7 +4245,7 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "status": 1,
-      "version": 752,
+      "version": 754,
       "name": "StreamPlay",
       "internalName": "StreamPlay",
       "authors": [
@@ -4253,7 +4253,7 @@
         "Hexated"
       ],
       "description": "#1 best extension based on MultiAPI",
-      "fileSize": 2371359,
+      "fileSize": 2372605,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "language": "en",
       "tvTypes": [
@@ -4266,7 +4266,7 @@
       ],
       "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
       "apiVersion": 1,
-      "fileHash": "sha256-2dfb74535d280b5ec43d84c16202cdb38c52f1ab8cc1e1cca2538077a1396ede",
+      "fileHash": "sha256-e1750877284430c0eaa085a24a249d8c5413fd785b26e77c007d2b903a53da90",
       "repositoryName": "Phisher Repo"
     },
     {
