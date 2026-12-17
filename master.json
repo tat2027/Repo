@@ -450,7 +450,7 @@
         "Phisher98"
       ],
       "description": "Anime and Movies includes (Donghuaword)",
-      "fileSize": 196417,
+      "fileSize": 200482,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "language": "zh",
       "tvTypes": [
@@ -459,7 +459,7 @@
       ],
       "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
       "apiVersion": 1,
-      "fileHash": "sha256-8c39532a12c4469bbd3649fc2462f68e0a16839f3ef5875c0c7d50a6014c1675",
+      "fileHash": "sha256-53ed29ed5511a4ae45b653625ae37d6e0dbf59cec2457e8b0981841611897a62",
       "repositoryName": "Phisher Repo"
     },
     {
@@ -1100,7 +1100,7 @@
       "repositoryName": "AllForU"
     },
     {
-      "version": 9,
+      "version": 12,
       "internalName": "Cinebetix",
       "name": "Cinebetix",
       "pluginClassName": "com.allforu.CinebetixPlugin",
@@ -1118,11 +1118,11 @@
         "Live"
       ],
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v9.cs3",
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v12.cs3",
       "description": "Cinebetix - Peliculas, series, anime y TV en vivo (Latino) con filas por seccion, busqueda e infinite scroll",
       "iconUrl": "https://www.cinebetix.com/icon-512.png",
-      "fileHash": "sha256-cbdcca94a226830f183ca5e313d16fcce7125a982af58d798b9645789be9549b",
-      "fileSize": 79347,
+      "fileHash": "sha256-b76bfa88adab498fbc44882e036e05b94427d19c38b3eee4fe9d248349fee966",
+      "fileSize": 115791,
       "repositoryName": "AllForU"
     },
     {
@@ -1745,13 +1745,13 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fibwatch.cs3",
       "status": 1,
-      "version": 19,
+      "version": 20,
       "name": "Fibwatch",
       "internalName": "Fibwatch",
       "authors": [
         "Phisher98"
       ],
-      "fileSize": 233674,
+      "fileSize": 234174,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "language": "bn",
       "tvTypes": [
@@ -1760,7 +1760,7 @@
       ],
       "iconUrl": "https://f.pondit.xyz/fibwatch-logo.png",
       "apiVersion": 1,
-      "fileHash": "sha256-1ca44928ffcb54f57c5ed0fd5fa84631cf9d509831fe0ffdb58c9143e3130109",
+      "fileHash": "sha256-671a3b8c5b2c3ec4614f37138943b0f63862d59768c5e6ecba952008097d438d",
       "repositoryName": "Phisher Repo"
     },
     {
@@ -2170,14 +2170,14 @@
     {
       "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
       "status": 1,
-      "version": 148,
+      "version": 149,
       "name": "IndStream",
       "internalName": "IndStream",
       "authors": [
         "Indflix"
       ],
       "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-      "fileSize": 552379,
+      "fileSize": 552941,
       "repositoryUrl": "https://github.com/dipender98/Indflix",
       "language": "hi",
       "tvTypes": [
@@ -2187,7 +2187,7 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
       "apiVersion": 1,
-      "fileHash": "sha256-6c3de3751cd661994c0ef57331344f1201211426afe8bfd8e32fe28daff4a70a",
+      "fileHash": "sha256-c42602d68b21cc1e5eda53a31df95ec46eded6a9d05fd6c2691c4b0d153bdbc3",
       "repositoryName": "Indflix"
     },
     {
@@ -4245,7 +4245,7 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "status": 1,
-      "version": 754,
+      "version": 761,
       "name": "StreamPlay",
       "internalName": "StreamPlay",
       "authors": [
@@ -4253,7 +4253,7 @@
         "Hexated"
       ],
       "description": "#1 best extension based on MultiAPI",
-      "fileSize": 2372605,
+      "fileSize": 2440061,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "language": "en",
       "tvTypes": [
@@ -4266,7 +4266,7 @@
       ],
       "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
       "apiVersion": 1,
-      "fileHash": "sha256-e1750877284430c0eaa085a24a249d8c5413fd785b26e77c007d2b903a53da90",
+      "fileHash": "sha256-8c127ae2792ca7d8c25ecbf97d1270d31c424c6476ecd5e7b43f5ea479f2b288",
       "repositoryName": "Phisher Repo"
     },
     {
