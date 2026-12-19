@@ -1374,7 +1374,7 @@
       "repositoryName": "Phisher Repo"
     },
     {
-      "version": 13,
+      "version": 15,
       "internalName": "Comix",
       "name": "Comix",
       "pluginClassName": "com.allforu.ComixPlugin",
@@ -1389,11 +1389,11 @@
         "Others"
       ],
       "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Comix-v13.cs3",
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Comix-v15.cs3",
       "description": "Comix - Read manhwa, manhua & manga online (premium in-app reader)",
       "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/comix.png",
-      "fileHash": "sha256-c5853d20aa10d9f03739ade225980542a6e413292588962b7f770d39e6e9d7be",
-      "fileSize": 58847,
+      "fileHash": "sha256-57a154426af557d77c2a36b500c63400f5a5c6daab6fb67d5668d07c22c2322a",
+      "fileSize": 69787,
       "repositoryName": "AllForU"
     },
     {
@@ -1643,7 +1643,7 @@
         "Eclipsia"
       ],
       "description": "Curated collection of Providers",
-      "fileSize": 1147677,
+      "fileSize": 1154026,
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "language": "en",
       "tvTypes": [
@@ -1652,7 +1652,7 @@
       ],
       "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
       "apiVersion": 1,
-      "fileHash": "sha256-143e367a70b4aa46cdb0c49f1e03e22d897394dfb62aeeba5404ada8a22e421d",
+      "fileHash": "sha256-f81b6e7b2e50459a9d3d7cb3e21befcc9d0809ca6566db573fc6c2a342c69238",
       "repositoryName": "Eclipsia"
     },
     {
@@ -5093,7 +5093,7 @@
         "parmod19"
       ],
       "description": "Ultimate hub for Indian Hindi Daily Soaps & Dramas",
-      "fileSize": 224327,
+      "fileSize": 224316,
       "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
       "language": "hi",
       "tvTypes": [
@@ -5101,7 +5101,7 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronTV.png",
       "apiVersion": 1,
-      "fileHash": "sha256-ea39202d9f2cac247bc482f6e52db8b7d0255784e1946c059e1c591f5f02503e",
+      "fileHash": "sha256-9533eef6c2255f348ae4c0f82791aca2984b68ba9741d28de48850ad54cfa7ea",
       "repositoryName": "Xtron Repo"
     },
     {
