@@ -1680,7 +1680,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1158217,
+    "fileSize": 1158881,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1689,7 +1689,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ea12f6f30400e910afee0dbfa088b90838d83eb2a417305352243e7c90aee4c1",
+    "fileHash": "sha256-3b179a7e420fc5a566b84af57c1a66ce83b9b2aea16105cb42f15db7a7f54a69",
     "repositoryName": "Eclipsia"
   },
   {
@@ -1702,7 +1702,7 @@
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1062336,
+    "fileSize": 1062978,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1714,7 +1714,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6aeb5532c486b84c2617fce06a6fc36aaf2ebe86128cdfe879aad7f045935d95",
+    "fileHash": "sha256-f773a3005f6b14958da6183ca0d12cb3299fb9a265db4c8a5dffdb492173a6d3",
     "repositoryName": "Eclipsia"
   },
   {
@@ -1727,7 +1727,7 @@
       "Eclipsia"
     ],
     "description": "Bangladesh Only",
-    "fileSize": 902135,
+    "fileSize": 902758,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -1736,7 +1736,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
     "apiVersion": 1,
-    "fileHash": "sha256-962cc07dd2493a28086baa9577e6eb230d75dd93d261a5f5e1de3314e273edc0",
+    "fileHash": "sha256-0bd33a9d583a9eeb4a0e80bcbf81c141bc873a17ab3d34a8e2f8655027458ca6",
     "repositoryName": "Eclipsia"
   },
   {
@@ -2048,7 +2048,7 @@
     "repositoryName": "Xtron Repo"
   },
   {
-    "version": 8,
+    "version": 9,
     "internalName": "HDMozi",
     "name": "HDMozi",
     "pluginClassName": "com.allforu.HDMoziPlugin",
@@ -2063,11 +2063,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v8.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v9.cs3",
     "description": "HDMozi - Magyar filmek és sorozatok online (Hungarian, HD)",
     "iconUrl": "https://images.weserv.nl/?url=ssl:hdmozi.hu/wp-content/uploads/2024/07/3D-smile-2.jpg&w=512&h=512&fit=cover",
-    "fileHash": "sha256-02332ba2be46a2aea3253d7e33aa43669aa2392c156a6f17a6915c828b256323",
-    "fileSize": 59385,
+    "fileHash": "sha256-d6da1f4fbdac0d29cd3d3c6439c0231c061aec05212236f42d120d9bf2967d72",
+    "fileSize": 66670,
     "repositoryName": "AllForU"
   },
   {
@@ -2695,7 +2695,7 @@
       "Eclipsia"
     ],
     "description": "Live Sports Events",
-    "fileSize": 2946433,
+    "fileSize": 2983887,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2703,7 +2703,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-11a1397f1a46258a7cde1799cb01e9e743e7ec04f5fddb38dde120e1bcff3fcd",
+    "fileHash": "sha256-301831721755fc54c84cf7608518d5e633843880dad6d85285ff213587e17fe0",
     "repositoryName": "Eclipsia"
   },
   {
