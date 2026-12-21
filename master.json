@@ -1,6 +1,6 @@
 {
   "name": "Unified CloudStream Master Repository",
-  "description": "Auto-merged master repository with 200+ extensions (235 extensions from 11 repositories)",
+  "description": "Auto-merged master repository with 200+ extensions (272 extensions from 12 repositories)",
   "manifestVersion": 2,
   "iconUrl": "https://raw.githubusercontent.com/LagradOst/CloudStream-3/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
   "pluginLists": [
@@ -29,6 +29,50 @@
       "fileHash": "sha256-313bd3128bfdf32d3aae219a720afd5e66c99598740d74c7c8c21740144cbccc",
       "fileSize": 55994,
       "repositoryName": "AllForU"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/4khdHub.cs3",
+      "status": 1,
+      "version": 4,
+      "name": "4khdHub",
+      "internalName": "4khdHub",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "4khdHub: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K —",
+      "fileSize": 70937,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/4khdhub.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-16a7e29a3ab8d8996c88ff2bd202c9f1fef728ce5147a2a1097ba2142387c83c",
+      "repositoryName": "Desi"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/9xFlix.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "9xFlix",
+      "internalName": "9xFlix",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "9xflix Hindi Movies & Web Series",
+      "fileSize": 54715,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/9xflix.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-3bf5f43e42e7968e6eb43b6612e077388d7e0a20134921f767a78979040ce774",
+      "repositoryName": "Desi"
     },
     {
       "version": 16,
@@ -440,6 +484,29 @@
       "repositoryName": "Phisher Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeGG.cs3",
+      "status": 1,
+      "version": 3,
+      "name": "AnimeGG",
+      "internalName": "AnimeGG",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Extracts Anime from Animegg (Subbed & Dubbed)",
+      "fileSize": 34371,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA"
+      ],
+      "iconUrl": "https://www.animegg.org/images/anime.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-4cec4d806767849ec93e54b9c6070e273362d9d49f6134658ac8b45030381603",
+      "repositoryName": "Desi"
+    },
+    {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeInWeb.cs3",
       "status": 1,
       "version": 12,
@@ -555,6 +622,29 @@
       "repositoryName": "Phisher Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimePlay.cs3",
+      "status": 1,
+      "version": 4,
+      "name": "AnimePlay",
+      "internalName": "AnimePlay",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Hindi Dubbed Anime from Animeplay/AnimeDekho ",
+      "fileSize": 95931,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://dub.animeplay.icu/favicon.ico",
+      "apiVersion": 1,
+      "fileHash": "sha256-115037f72d1e91da3bbc1b306faac4fbb0b5c7fc6c23ee4d36c23cc96b79cd39",
+      "repositoryName": "Desi"
+    },
+    {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3",
       "status": 1,
       "version": 19,
@@ -576,6 +666,29 @@
       "apiVersion": 1,
       "fileHash": "sha256-ced65a7e1a30ea1ec14208e2688da8d4b41ef1cc4a6f229abab49c669f3506f9",
       "repositoryName": "Phisher Repo"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeSky.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "AnimeSky",
+      "internalName": "AnimeSky",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Hindi Dubbed Anime from AnimeSky/AnimeSalt",
+      "fileSize": 31841,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://animesky.app/wp-content/uploads/AnimeSkyIcon-193x202.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-c7ee94f33c62fcbeb6f8586c4c843584e79586830f0ed27df435d063d2e353cc",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeStream.cs3",
@@ -692,6 +805,29 @@
       "repositoryName": "AllForU"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeVilla.cs3",
+      "status": 1,
+      "version": 4,
+      "name": "AnimeVilla",
+      "internalName": "AnimeVilla",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Hindi Dubbed Anime from AnimeVilla",
+      "fileSize": 42223,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://animevilla.org/wp-content/uploads/2026/04/fevicon.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-bab9c74fdc93fea697de297f61a8368fa94d23b351e0bb24abb16080fb6d4c4c",
+      "repositoryName": "Desi"
+    },
+    {
       "version": 8,
       "internalName": "AnimeVillage",
       "name": "AnimeVillage",
@@ -805,6 +941,28 @@
       "apiVersion": 1,
       "fileHash": "sha256-7b40de1079f3b4428ef95cd4d70d0319a988578c8db3714f16d4e2906798d049",
       "repositoryName": "Phisher Repo"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AniStream.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "AniStream",
+      "internalName": "AniStream",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Watch anime in HD with English Sub and Dub from AniStream",
+      "fileSize": 43942,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie"
+      ],
+      "iconUrl": "https://anistream.one/og.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-14d3529bc15c12eeddc53c2aa59c242667a586ef167df2d9de620cba7250f117",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniSuge.cs3",
@@ -943,6 +1101,50 @@
       "apiVersion": 1,
       "fileHash": "sha256-282c43012d0677ae8f88427a71508d311d05bb0b51cb9ec5912a3c3ab9917fda",
       "repositoryName": "Raghav Repo"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AryaVidya.cs3",
+      "status": 1,
+      "version": 16,
+      "name": "AryaVidya",
+      "internalName": "AryaVidya",
+      "authors": [
+        "decodede"
+      ],
+      "description": "Free PW batches, lectures, OTT videos.",
+      "fileSize": 59648,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "en",
+      "tvTypes": [
+        "Others"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/decodede/cs-repo/main/icons/AryaVidya.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-dc18270bf9919e37a2cdd08d313c433a7f54382f4523c0f9a37e6e68756319ae",
+      "repositoryName": "Desi"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AsiaFlix.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "AsiaFlix",
+      "internalName": "AsiaFlix",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Asiaflix - Asian Dramas and Movies",
+      "fileSize": 49402,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "en",
+      "tvTypes": [
+        "AsianDrama",
+        "TvSeries",
+        "Movie"
+      ],
+      "iconUrl": "https://asiaflix.net/assets/apple-touch-icon.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-04c9f723bbee318dddc3375d20a4a9d18ee2342f3aad2ed8ed04e8d73a0b4ba4",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BanglaPlex.cs3",
@@ -1194,6 +1396,29 @@
       "fileHash": "sha256-8779556ae9756c5f8f3c506af78e0c55363e6c9bd0fb671f93a9198480c90f8a",
       "fileSize": 95199,
       "repositoryName": "AllForU"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Cinedoz.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "Cinedoz",
+      "internalName": "Cinedoz",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Provider for CineDoze - Hindi Dubbed, BanglaDub, Bollywood, Hollywood Movies & Web Series.",
+      "fileSize": 45554,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "bn",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://cinedoze.tv/wp-content/uploads/2024/05/cropped-4980085-192x192.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-ceac6f2bead12bf073b5fbcac686628f12386288f5be1dc41e6eec91c1eb589b",
+      "repositoryName": "Desi"
     },
     {
       "iconUrl": "https://cinedoze.tv/wp-content/uploads/2024/05/CineDoze.Com-Logo.png",
@@ -1527,6 +1752,28 @@
       "repositoryName": "Phisher Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/DesireMovies.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "DesireMovies",
+      "internalName": "DesireMovies",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "DesireMovies - Hindi Movies & Web Series",
+      "fileSize": 62570,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/desiremovies.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-c94891113d04269503fe0d5b21114ab31296bfe30687d39f8cf4d15ec2d371d7",
+      "repositoryName": "Desi"
+    },
+    {
       "iconUrl": "https://www.google.com/s2/favicons?domain=desi-serials.to&sz=%size%",
       "fileHash": "sha256-c4fac416454e861ede1c55ff0900b2bbaf56b8e3e9f0f351fa7986d8e6cc23cc",
       "apiVersion": 1,
@@ -1636,6 +1883,29 @@
       "repositoryName": "Phisher Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/DramaCool.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "DramaCool",
+      "internalName": "DramaCool",
+      "authors": [
+        "Faisal0786"
+      ],
+      "description": "Dramacool - Asian Dramas, Movies & K-Shows",
+      "fileSize": 35832,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "en",
+      "tvTypes": [
+        "AsianDrama",
+        "TvSeries",
+        "Movie"
+      ],
+      "iconUrl": "https://dramacool9.com.ro/wp-content/themes/dramacool/favicon.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-18ed218157830b4041e32b4cb82c29699685d9d90054f3f4d652de3d241f0119",
+      "repositoryName": "Desi"
+    },
+    {
       "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/DudeFilms.cs3",
       "status": 1,
       "version": 30,
@@ -1688,7 +1958,7 @@
         "Eclipsia"
       ],
       "description": "Curated collection of Providers",
-      "fileSize": 1158881,
+      "fileSize": 1159369,
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "language": "en",
       "tvTypes": [
@@ -1697,7 +1967,7 @@
       ],
       "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
       "apiVersion": 1,
-      "fileHash": "sha256-3b179a7e420fc5a566b84af57c1a66ce83b9b2aea16105cb42f15db7a7f54a69",
+      "fileHash": "sha256-3ff79c27183e36a76e8cedd8583af8dfb39bdf891998198abc55140fa3e38f30",
       "repositoryName": "Eclipsia"
     },
     {
@@ -1710,7 +1980,7 @@
         "Eclipsia"
       ],
       "description": "AniList & Kitsu Catalog with Anime Providers",
-      "fileSize": 1062978,
+      "fileSize": 1063417,
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "language": "en",
       "tvTypes": [
@@ -1722,20 +1992,20 @@
       ],
       "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
       "apiVersion": 1,
-      "fileHash": "sha256-f773a3005f6b14958da6183ca0d12cb3299fb9a265db4c8a5dffdb492173a6d3",
+      "fileHash": "sha256-172223ebc283e2cdea304267e2849d57d29f7f99c7732ca0d71bb9ff968992c7",
       "repositoryName": "Eclipsia"
     },
     {
       "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
       "status": 1,
-      "version": 10,
+      "version": 13,
       "name": "EclipsiaBDIX",
       "internalName": "EclipsiaBDIX",
       "authors": [
         "Eclipsia"
       ],
       "description": "Bangladesh Only",
-      "fileSize": 902758,
+      "fileSize": 921133,
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "language": "en",
       "tvTypes": [
@@ -1744,7 +2014,7 @@
       ],
       "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
       "apiVersion": 1,
-      "fileHash": "sha256-0bd33a9d583a9eeb4a0e80bcbf81c141bc873a17ab3d34a8e2f8655027458ca6",
+      "fileHash": "sha256-3b5cb7254301cd15c9646a19d092aad78e3867e20e7cf1af2ea3c7ac77691ea8",
       "repositoryName": "Eclipsia"
     },
     {
@@ -1856,6 +2126,29 @@
       "repositoryName": "Phisher Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FilmFly.cs3",
+      "status": 1,
+      "version": 28,
+      "name": "FilmFly",
+      "internalName": "FilmFly",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "FilmyFly Provider for Bollywood, South Hindi Dubbed, Hollywood Movies & Web Series",
+      "fileSize": 39043,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://img.iwebp.store/images/files/afaa901b76bc48d57a346319423035dd384208.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-bc7a1e6102fb0f15f5216f229a9da0d553fc4f200b5722cc9d9a70cdff2878e9",
+      "repositoryName": "Desi"
+    },
+    {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
       "status": 1,
       "version": 18,
@@ -1877,6 +2170,30 @@
       "apiVersion": 1,
       "fileHash": "sha256-a51ad440a6082898d1451f66b0bbc9209dbcb541a0b80e11be0209608f74ed61",
       "repositoryName": "Phisher Repo"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FloxAnimeIndia.cs3",
+      "status": 1,
+      "version": 3,
+      "name": "FloxAnimeIndia",
+      "internalName": "FloxAnimeIndia",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "FloxAnimeIndia-Watch Anime in Hindi, English & Japanese",
+      "fileSize": 26450,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "OVA"
+      ],
+      "iconUrl": "https://floxanimeindia.in.net/logo.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-cd221948952a1ab4648cc4043b3487068e44b07e2225f6411dfaebc8c86574b9",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
@@ -2101,6 +2418,28 @@
       "repositoryName": "CNC Repo (All Language)"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/HDPlay4u.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "HDPlay4u",
+      "internalName": "HDPlay4u",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "HDPlay4u: Watch & stream latest Bollywood, Hollywood & South Hindi-dubbed movies and web series",
+      "fileSize": 39274,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/hdplay4u.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-45bc1f38b6d4b41db94e1c2239350094679a14d961899ecd545dcfe44845a8e4",
+      "repositoryName": "Desi"
+    },
+    {
       "iconUrl": "https://www.google.com/s2/favicons?domain=rezka.ag&sz=%size%",
       "fileHash": "sha256-be713d0cee8feac0332d430c615ef6c73d113e076f9fb08ee8c44cb74df8ac57",
       "apiVersion": 1,
@@ -2236,6 +2575,28 @@
       "apiVersion": 1,
       "fileHash": "sha256-34963b22f6a5e36b2cbb008f7ad0ce465ba5052d15df8760cee3a6a80c0a2d97",
       "repositoryName": "Phisher Repo"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/India4Movies.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "India4Movies",
+      "internalName": "India4Movies",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "India4Movies: Download & Stream Latest Bollywood, Hollywood Hindi Dubbed, South Indian Dubbed Movies & Web Series in 480p, 720p, 1080p & 4K.",
+      "fileSize": 64599,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/india4movies.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-120fc58921e8242d7ec3541ccab1c46fd17c1925c9624e1e2bf3173f70603c79",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
@@ -2395,6 +2756,52 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/JioTVPlusProvider.cs3",
       "name": "JioTVPlusProvider",
       "repositoryName": "CNC Repo (All Language)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Joya9.cs3",
+      "status": 1,
+      "version": 3,
+      "name": "Joya9",
+      "internalName": "Joya9",
+      "authors": [
+        "Faisal Ansari"
+      ],
+      "description": "Watch and download free movies and web series. (Use VPN in India)",
+      "fileSize": 27541,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "bn",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://joya9tv1.com/wp-content/uploads/2024/02/cropped-JAYA9-APK-512x512-1.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-d58d4b7d96487d70a7d57c83dbd6a89e3c1ac27e639cbab61905035aa11f0c48",
+      "repositoryName": "Desi"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/JustAnime.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "JustAnime",
+      "internalName": "JustAnime",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Watch Sub & Dub Anime in HD from JustAnime",
+      "fileSize": 37157,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "en",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA"
+      ],
+      "iconUrl": "https://justanime.to/icon-192.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-069da9302cd92bbfd7b81c87eb1a852194ecbae992c2a3ce2182ec82c1511533",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
@@ -2603,6 +3010,29 @@
       "repositoryName": "Phisher Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
+      "status": 1,
+      "version": 6,
+      "name": "KmMovies",
+      "internalName": "KmMovies",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K – Formerly Khatrimaza.",
+      "fileSize": 69979,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/kmmovies.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-aed4c441cf76a181566b76dbb2fb583639bcfc65c3f524d1db897bf4afa63d24",
+      "repositoryName": "Desi"
+    },
+    {
       "version": 16,
       "internalName": "LaMovie",
       "name": "LaMovie",
@@ -2703,7 +3133,7 @@
         "Eclipsia"
       ],
       "description": "Live Sports Events",
-      "fileSize": 2983887,
+      "fileSize": 2984292,
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "language": "en",
       "tvTypes": [
@@ -2711,7 +3141,7 @@
       ],
       "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
       "apiVersion": 1,
-      "fileHash": "sha256-301831721755fc54c84cf7608518d5e633843880dad6d85285ff213587e17fe0",
+      "fileHash": "sha256-cf38245b0d83f9cfdb914fad94a3d4212042622a13bbac254b71a287f2cf7bc1",
       "repositoryName": "Eclipsia"
     },
     {
@@ -2887,6 +3317,30 @@
       "repositoryName": "AllForU"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MkvBase.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "MkvBase",
+      "internalName": "MkvBase",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "",
+      "fileSize": 48313,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "AsianDrama"
+      ],
+      "iconUrl": "",
+      "apiVersion": 1,
+      "fileHash": "sha256-e6cc94ae412045ed526d05289eafa6e263a9046fadd0606b82c66ecd42091450",
+      "repositoryName": "Desi"
+    },
+    {
       "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/MLSBD-Logo.png",
       "fileHash": "sha256-7a0fe52dedd546eb0b2df5c16c2e0cd08dd8bcd791ec083df6c62b26236de5a4",
       "apiVersion": 1,
@@ -2909,6 +3363,28 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MLSBDProvider.cs3",
       "name": "MLSBDProvider",
       "repositoryName": "CNC Repo (All Language)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Motchill.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "Motchill",
+      "internalName": "Motchill",
+      "authors": [
+        "Phisher98"
+      ],
+      "description": "Motchill - Vietnamese movies & TV series (Vietsub, Thuyết Minh)",
+      "fileSize": 232068,
+      "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+      "language": "vi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://www.google.com/s2/favicons?domain=motchilly.shop&sz=%size%",
+      "apiVersion": 1,
+      "fileHash": "sha256-f80cb5fd3d99eb8c01c1b20f8d5ce64ec91da8e2405004990b2d5f3a9461b7f1",
+      "repositoryName": "Phisher Repo"
     },
     {
       "version": 11,
@@ -2936,14 +3412,14 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
       "status": 1,
-      "version": 1,
+      "version": 2,
       "name": "MovieBlast",
       "internalName": "MovieBlast",
       "authors": [
         "Phisher98"
       ],
       "description": "MovieBlast App",
-      "fileSize": 196245,
+      "fileSize": 197307,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "language": "te",
       "tvTypes": [
@@ -2952,7 +3428,7 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movieblast.png",
       "apiVersion": 1,
-      "fileHash": "sha256-8998a1534ff986421493691e243c7123607634c4281014109ed8e885540be936",
+      "fileHash": "sha256-22a69b89ff3a87773594e1debd3554e78933a3383ff48b2757364dbab24a9ad3",
       "repositoryName": "Phisher Repo"
     },
     {
@@ -3184,6 +3660,29 @@
       "repositoryName": "Phisher Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MoviesHunt.cs3",
+      "status": 1,
+      "version": 4,
+      "name": "MoviesHunt",
+      "internalName": "MoviesHunt",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Movieshunt Provider for Hindi Dubbed, Bollywood, Hollywood Movies & Web Series.",
+      "fileSize": 44906,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://movieshunt.living/wp-content/uploads/2024/11/favicon-icon.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-c94731ed1cb22ed377d5f40d1ce167c46f1a71b130982041c1d88e27d890335e",
+      "repositoryName": "Desi"
+    },
+    {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
       "status": 1,
       "version": 41,
@@ -3368,6 +3867,29 @@
       "url": "https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/builds/Netmirror.cs3",
       "name": "Netmirror",
       "repositoryName": "NetMirror"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/NetMovie.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "NetMovie",
+      "internalName": "NetMovie",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "NetMovie Provider",
+      "fileSize": 33590,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "",
+      "apiVersion": 1,
+      "fileHash": "sha256-c40114f5211decfde234f3191e13a5ac04ea1fd469782926dc706b5b8f4a0097",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
@@ -3617,6 +4139,28 @@
       "repositoryName": "FLUMMOX Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/OttSource.cs3",
+      "status": 1,
+      "version": 10,
+      "name": "OttSource",
+      "internalName": "OttSource",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "OttSource Plugin Contains - Netflix Hindi, Amazon Prime Video, Disney+,  Jio Hotstar Contents in Multiple Languages",
+      "fileSize": 111297,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/2504929.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-b5ecbfa37189add76fece3026080aff163754f0b32b32fc04c5a07dfa4f06539",
+      "repositoryName": "Desi"
+    },
+    {
       "version": 12,
       "internalName": "PelishaxPro",
       "name": "PelishaxPro",
@@ -3777,10 +4321,10 @@
     },
     {
       "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/PlayZTVProvider/logo.jpg",
-      "fileHash": "sha256-d86ed58c984a19128a5d4e138b039b870ac4e1b760b3aa1b8499f1a0fe1eb10b",
+      "fileHash": "sha256-f4c9a2804c3520d364d5d8a3926f9aa8f86329bf8cce3dc664f58521e2a1a819",
       "apiVersion": 1,
       "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "fileSize": 118938,
+      "fileSize": 120932,
       "status": 1,
       "language": "ta",
       "authors": [
@@ -3789,7 +4333,7 @@
       "tvTypes": [
         "Live"
       ],
-      "version": 50,
+      "version": 51,
       "internalName": "PlayZTVProvider",
       "description": "Watch Live TV channels & sports via PlayZTV",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
@@ -4040,6 +4584,30 @@
       "repositoryName": "AllForU"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ReelFren.cs3",
+      "status": 1,
+      "version": 5,
+      "name": "ReelFren",
+      "internalName": "ReelFren",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "ReelFren Provide Shorts Videos From Various Providers",
+      "fileSize": 45583,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "en",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "AsianDrama"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/ReelFren.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-3479bd5098923ca06fae56a53b733f58efe01e2d3911444be940899c17b6549f",
+      "repositoryName": "Desi"
+    },
+    {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RingZ.cs3",
       "status": 1,
       "version": 13,
@@ -4060,6 +4628,28 @@
       "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ringz.png",
       "apiVersion": 1,
       "fileHash": "sha256-9e4e31be10ae35bc65245382653460f89cc2766a9fa6d2b13e867eb4d33772be",
+      "repositoryName": "Phisher Repo"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RoPhim.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "RoPhim",
+      "internalName": "RoPhim",
+      "authors": [
+        "Phisher98"
+      ],
+      "description": "RoPhim - Vietnamese movies & TV series (Vietsub, Thuyết Minh)",
+      "fileSize": 218699,
+      "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+      "language": "vi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.net&sz=%size%",
+      "apiVersion": 1,
+      "fileHash": "sha256-1700c2a8ca032e6d1a81beea5207719b60c1783ece13e49a09a8e42794dcb6a0",
       "repositoryName": "Phisher Repo"
     },
     {
@@ -4109,6 +4699,31 @@
       "fileHash": "sha256-24019895678f8eeb25cd754efbf8bd711e65ac28e8ce78ea7f8ec52d71f1bcdd",
       "fileSize": 49295,
       "repositoryName": "AllForU"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SDmovies.cs3",
+      "status": 1,
+      "version": 4,
+      "name": "SDmovies",
+      "internalName": "SDmovies",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "Multi language Movies and Tv shows provider",
+      "fileSize": 37014,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "TvSeries",
+        "Movie",
+        "AsianDrama",
+        "Anime",
+        "Torrent"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/3a33c253fe5e25b4d61a6a8eb78da2a1.webp",
+      "apiVersion": 1,
+      "fileHash": "sha256-42ddc2359d1ef99aa9aa437365acfa075c3ca36d1d79c13553c2a4b6608253db",
+      "repositoryName": "Desi"
     },
     {
       "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/ShakzzVerse.png",
@@ -4244,10 +4859,10 @@
     },
     {
       "iconUrl": "https://sportzxlive.com/wp-content/uploads/2026/04/cropped-logo-1-2048x1611-1-1024x806.png",
-      "fileHash": "sha256-814950e65834e929d8d3eb66fa4c50223bbd9c3c786188a3ba934d4e185d6ab4",
+      "fileHash": "sha256-933102587bd82b9a4cedc2f8ec4dda39db2cee39c762eb2cdc74786463918a0b",
       "apiVersion": 1,
       "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "fileSize": 123794,
+      "fileSize": 124548,
       "status": 1,
       "language": "ta",
       "authors": [
@@ -4256,7 +4871,7 @@
       "tvTypes": [
         "Live"
       ],
-      "version": 33,
+      "version": 34,
       "internalName": "SportzxProvider",
       "description": "Watch Live Sports Events via SportzX",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
@@ -4305,6 +4920,31 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/StreamFlixProvider.cs3",
       "name": "StreamFlixProvider",
       "repositoryName": "CNC Repo (All Language)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
+      "status": 1,
+      "version": 107,
+      "name": "StreamHubOne",
+      "internalName": "StreamHubOne",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
+      "fileSize": 1808818,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "AnimeMovie",
+        "AsianDrama"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
+      "apiVersion": 1,
+      "fileHash": "sha256-c490b3b76248ba8c3a6b2fe997560a568d210e28f74968898a54fcc25843767a",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
@@ -4402,6 +5042,30 @@
       "repositoryName": "Phisher Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "SubDubAnime",
+      "internalName": "SubDubAnime",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "SubDubAnime - Hindi Sub & Dub Anime, Movies, Series and Dramas",
+      "fileSize": 24637,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://www.subdubanime.site/favicon.ico?m=1",
+      "apiVersion": 1,
+      "fileHash": "sha256-39c1431bf3ff1225a247c859411551491c379ed65ee58680ed8b30a094c3db76",
+      "repositoryName": "Desi"
+    },
+    {
       "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse/icon.png",
       "fileHash": "sha256-8704088ea468c56d8c9b3211fd12c7b3d8bf4b20db0423be07d7bacf49572ade",
       "apiVersion": 1,
@@ -4447,6 +5111,28 @@
       "apiVersion": 1,
       "fileHash": "sha256-9a2f8ad06982ce6b7be10336e48b79322667fb34b8b9e329e1ebb1d06e3eb090",
       "repositoryName": "Phisher Repo"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "TamilBlaster",
+      "internalName": "TamilBlaster",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "TamilBlasters Provider for Tamil, Telugu, Malayalam, Kannada, Hindi & Multi-Audio Movies and Web Series.",
+      "fileSize": 39373,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "ta",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://www.1tamilblasters.shop/wp-content/uploads/2024/12/cropped-TBLFavi-1-192x192.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-752af755100b85d587819683cb9c12362e62bc43624bd0770cccbd2e29c95565",
+      "repositoryName": "Desi"
     },
     {
       "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/TamilDhoolProvider/icon.png",
@@ -4512,6 +5198,30 @@
       "repositoryName": "Phisher Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilToon.cs3",
+      "status": 1,
+      "version": 9,
+      "name": "TamilToon",
+      "internalName": "TamilToon",
+      "authors": [
+        "Toon"
+      ],
+      "description": "TamilTvToons provider for Hindi-dubbed & Tamil Movies & TV shows, Anime and Asian dramas",
+      "fileSize": 46123,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "AsianDrama"
+      ],
+      "iconUrl": "https://tamiltvtoons.sbs/wp-content/uploads/2025/10/cropped-photo_2025-05-20_17-44-49.jpg",
+      "apiVersion": 1,
+      "fileHash": "sha256-5e39e236de098ffc66bc89474f7b429e385ffbdf2618eabb7712a37250617328",
+      "repositoryName": "Desi"
+    },
+    {
       "version": 11,
       "internalName": "TamilTvToons",
       "name": "TamilTvToons",
@@ -4556,6 +5266,29 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/TamilUltraProvider.cs3",
       "name": "TamilUltraProvider",
       "repositoryName": "CNC Repo (All Language)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/The Movie Flix.cs3",
+      "status": 1,
+      "version": 31,
+      "name": "The Movie Flix",
+      "internalName": "The Movie Flix",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "TheMoviesFlix provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
+      "fileSize": 60319,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "TvSeries",
+        "Movie",
+        "Anime"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/tmf.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-f4ae0391672976e5cf546470b8bd67bce7a0fe2b855c2ea2daf15c09991072c7",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TheMoviesFlix.cs3",
@@ -4627,6 +5360,29 @@
       "repositoryName": "Raghav Repo"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonPlay.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "ToonPlay",
+      "internalName": "ToonPlay",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "ToonPlay :- Hindi Dubbed Anime Provider.",
+      "fileSize": 40796,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/toonplay.webp",
+      "apiVersion": 1,
+      "fileHash": "sha256-9d594b8a0d4480c7b0654b7eaaf40636f3cf0461dbc80b72f4a8da1b6f0d983a",
+      "repositoryName": "Desi"
+    },
+    {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3",
       "status": 1,
       "version": 16,
@@ -4671,6 +5427,29 @@
       "apiVersion": 1,
       "fileHash": "sha256-bd855390221b319a8852d7a1bcf5af46ffe9c4ad2e56d2af615bdae6ebd10c75",
       "repositoryName": "Phisher Repo"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonWorldForAll.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "ToonWorldForAll",
+      "internalName": "ToonWorldForAll",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "ToonWorld4All:- Biggest Collection of Dubbed Anime",
+      "fileSize": 89558,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime"
+      ],
+      "iconUrl": "https://toonworld4all.me/wp-content/uploads/2025/08/cropped-Toon-World-New-Logo-Image-Aug-15-2025-12_52_45-AM-192x192.png",
+      "apiVersion": 1,
+      "fileHash": "sha256-a6437ba966e6d040f9ac1fa5a3597e6666cf410f4211e167648bad70f85aa25d",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
@@ -5016,6 +5795,29 @@
       "repositoryName": "AllForU"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/WatchDrama.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "WatchDrama",
+      "internalName": "WatchDrama",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "WatchDrama — Free Short Drama Streaming",
+      "fileSize": 34927,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "en",
+      "tvTypes": [
+        "TvSeries",
+        "Anime",
+        "Movie"
+      ],
+      "iconUrl": "https://watchdrama.app/icon.png?utm_source=chatgpt.com",
+      "apiVersion": 1,
+      "fileHash": "sha256-ae656085800cacc31ed0c0d47bc8fbd0f710bb498a2f5b63946155d5f2fd6887",
+      "repositoryName": "Desi"
+    },
+    {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3",
       "status": 1,
       "version": 5,
@@ -5281,6 +6083,50 @@
       "apiVersion": 1,
       "fileHash": "sha256-1030453d97d1a90607a1c85c7ad1da2ec28472722527a89820cf44bf0eaa0911",
       "repositoryName": "Phisher Repo"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "ZeeFliz",
+      "internalName": "ZeeFliz",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
+      "fileSize": 83333,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz.jpg",
+      "apiVersion": 1,
+      "fileHash": "sha256-023ca5f0780f3fa692a8232ad152ca5ce321c260843c39210039b0ce046cf193",
+      "repositoryName": "Desi"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
+      "status": 1,
+      "version": 2,
+      "name": "ZeeFliz4k",
+      "internalName": "ZeeFliz4k",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "ZeeFliz4k: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K —",
+      "fileSize": 72236,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "hi",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz4k.webp",
+      "apiVersion": 1,
+      "fileHash": "sha256-d7d600dfc2a7ea05a2c3fa75323c84dfb1065948408ed449acf8565c7eeb35fc",
+      "repositoryName": "Desi"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Zinkmovies.cs3",
