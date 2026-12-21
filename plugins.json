@@ -1385,7 +1385,7 @@
     "repositoryName": "AllForU"
   },
   {
-    "version": 13,
+    "version": 19,
     "internalName": "Cinebetix",
     "name": "Cinebetix",
     "pluginClassName": "com.allforu.CinebetixPlugin",
@@ -1403,11 +1403,11 @@
       "Live"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v13.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v19.cs3",
     "description": "Cinebetix - Peliculas, series, anime y TV en vivo (Latino). Incluye verificacion Cloudflare con raton virtual para Android TV y control remoto.",
     "iconUrl": "https://www.cinebetix.com/icon-512.png",
-    "fileHash": "sha256-8779556ae9756c5f8f3c506af78e0c55363e6c9bd0fb671f93a9198480c90f8a",
-    "fileSize": 95199,
+    "fileHash": "sha256-3d7b314caa18cb6e9c27fd5f2185a1c9508e023cc531080ccf4b3a58cdd45a5a",
+    "fileSize": 137378,
     "repositoryName": "AllForU"
   },
   {
@@ -1992,7 +1992,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1159369,
+    "fileSize": 1161044,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2001,20 +2001,20 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3ff79c27183e36a76e8cedd8583af8dfb39bdf891998198abc55140fa3e38f30",
+    "fileHash": "sha256-39262555036a51610526f6084a68ab852ab3f70e1a0402d7331fd824d14e79c6",
     "repositoryName": "Eclipsia"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1063417,
+    "fileSize": 1086624,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2026,7 +2026,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-172223ebc283e2cdea304267e2849d57d29f7f99c7732ca0d71bb9ff968992c7",
+    "fileHash": "sha256-b7d1bd37d9bf981ec27cd9a330dd3dcc43513c5fe266729a0d74ef3241a47eb7",
     "repositoryName": "Eclipsia"
   },
   {
@@ -2861,14 +2861,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 57,
+    "version": 59,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 677810,
+    "fileSize": 717421,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -2877,7 +2877,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-7b5b88297374b2a45bd564386441a98221df31bc9826da136c50735696df0e5d",
+    "fileHash": "sha256-96751c8af89b5cdfc4d10a3322a97d23163f795be684dc965343800fd2301a4f",
     "repositoryName": "Raghav Repo"
   },
   {
@@ -3181,14 +3181,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
     "status": 1,
-    "version": 9,
+    "version": 10,
     "name": "LiveSports",
     "internalName": "LiveSports",
     "authors": [
       "Eclipsia"
     ],
     "description": "Live Sports Events",
-    "fileSize": 2984292,
+    "fileSize": 2999375,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -3196,7 +3196,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-cf38245b0d83f9cfdb914fad94a3d4212042622a13bbac254b71a287f2cf7bc1",
+    "fileHash": "sha256-f422ce90bd94af40dad84ada6de11879d261692e3bd7215a7506c910249fc127",
     "repositoryName": "Eclipsia"
   },
   {
@@ -3786,14 +3786,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Movy.cs3",
     "status": 1,
-    "version": 7,
+    "version": 8,
     "name": "Movy",
     "internalName": "Movy",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movy - Movies and TV shows with multi-language audio (English, German, French, Hindi, Spanish, Tamil and more)",
-    "fileSize": 76635,
+    "fileSize": 77314,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -3802,9 +3802,9 @@
       "Anime",
       "AnimeMovie"
     ],
-    "iconUrl": "https://www.movy.sx/icon-192x192.png",
+    "iconUrl": "https://www.racz.to/apple-touch-icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-e807cb50d1f139503d01287fda213cba9de03abb6e7e48b5074c083bbd6db387",
+    "fileHash": "sha256-933a078bb82a4b3b980e41366e9af7261b0e846d44a414472e979baa6df38248",
     "repositoryName": "Raghav Repo"
   },
   {
@@ -4334,14 +4334,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Play4u.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "Play4u",
     "internalName": "Play4u",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Play4u - Movies and series with multi-language audio and quality options",
-    "fileSize": 63653,
+    "fileSize": 75688,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4350,7 +4350,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=play4u.org&sz=64",
     "apiVersion": 1,
-    "fileHash": "sha256-c0215d46d978f75fd1dcfb8c383524ae7ad4b534456b55005ba10ad85f6449d1",
+    "fileHash": "sha256-b712c44c2f63353093ebd22fa03f70f4cc46034f6a948198487bca96dc59cd39",
     "repositoryName": "Raghav Repo"
   },
   {
@@ -4979,14 +4979,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
     "status": 1,
-    "version": 107,
+    "version": 109,
     "name": "StreamHubOne",
     "internalName": "StreamHubOne",
     "authors": [
       "Faisal"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1808668,
+    "fileSize": 1825336,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -4998,7 +4998,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-53362173d8e5b3fe8bcae6c9eeb15e70433e12ba08b3267bfbb4b662beff8063",
+    "fileHash": "sha256-b73796482ad3c6d97d1cf7971f18e358557795fcadf19ab4bece8d3c8a5da461",
     "repositoryName": "Desi"
   },
   {
@@ -6063,7 +6063,7 @@
       "parmod19"
     ],
     "description": "Ultimate hub for Indian Hindi Daily Soaps & Dramas",
-    "fileSize": 224135,
+    "fileSize": 224168,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -6071,7 +6071,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronTV.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9843b28cb2c393cffe2d5ff728ba33aa3807345868298edbca64507b572e0175",
+    "fileHash": "sha256-d4b739bb91f3f34c30309be3d68307f99fa641b39522ff0d68f10939810ff307",
     "repositoryName": "Xtron Repo"
   },
   {
@@ -6142,14 +6142,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "ZeeFliz",
     "internalName": "ZeeFliz",
     "authors": [
       "Faisal"
     ],
     "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
-    "fileSize": 83333,
+    "fileSize": 83547,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -6158,7 +6158,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-023ca5f0780f3fa692a8232ad152ca5ce321c260843c39210039b0ce046cf193",
+    "fileHash": "sha256-8858271d5471b0732d1508dc81064623f85a42ccf0f13316565fd1adec88563f",
     "repositoryName": "Desi"
   },
   {
