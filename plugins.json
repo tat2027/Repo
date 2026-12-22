@@ -68,10 +68,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/AK47SportsProvider/logo.png",
-    "fileHash": "sha256-0289e1489ed34f9f7b0d76956ab65eec36bcc95b4d5af6d57ff7cbfa3edadae5",
+    "fileHash": "sha256-357009e4ae6d7d06cd43c7842ea9c10a9fc9e8ffd7cedb044babf7c2d6ccf42e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 119744,
+    "fileSize": 119726,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -80,7 +80,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "AK47SportsProvider",
     "description": "Watch Live TV channels & sports via AK47Sports",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/AK47SportsProvider.cs3",
@@ -1725,10 +1725,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/CrexiFyProvider/logo.png",
-    "fileHash": "sha256-d15f1bfaf1dbaa52430199f8964d94abdc090d92e1981948e9fd3b7c6b50abd0",
+    "fileHash": "sha256-020946bdddfde1da54eb329a5f81cca35bfc128305c6c4ab3abb2a8a58f22c67",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 121836,
+    "fileSize": 121824,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -1737,7 +1737,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "CrexiFyProvider",
     "description": "Watch Live TV channels & sports via CrexiFy TV",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CrexiFyProvider.cs3",
@@ -2036,7 +2036,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1161105,
+    "fileSize": 1164631,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2045,7 +2045,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f3b4b88b3395e34e04993f4acdfbb6bc0c3c73a0a7d3c1e919587d7ca6bb4b75",
+    "fileHash": "sha256-9af42d6a2f20eccb924c37607c37eeaab2e3145a964ff59a6a1234cd75866889",
     "repositoryName": "Eclipsia"
   },
   {
@@ -2058,7 +2058,7 @@
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1086624,
+    "fileSize": 1090234,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2070,7 +2070,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b7d1bd37d9bf981ec27cd9a330dd3dcc43513c5fe266729a0d74ef3241a47eb7",
+    "fileHash": "sha256-f79309e343ba91a88801b25a09d7dd39eed9e82d9e30f1f4d1300f85b8673015",
     "repositoryName": "Eclipsia"
   },
   {
@@ -2083,7 +2083,7 @@
       "Eclipsia"
     ],
     "description": "Bangladesh Only",
-    "fileSize": 921133,
+    "fileSize": 924616,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2092,7 +2092,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3b5cb7254301cd15c9646a19d092aad78e3867e20e7cf1af2ea3c7ac77691ea8",
+    "fileHash": "sha256-ab15053b0d4db9b348c9fe354804121e5fbbae5fa3a6b2443bea604790cc27d1",
     "repositoryName": "Eclipsia"
   },
   {
@@ -2320,10 +2320,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/GeeSportsProvider/logo.png",
-    "fileHash": "sha256-3476964d95936d4998748afd41edc6a8b7bec144bf47833dbb220b9d94773351",
+    "fileHash": "sha256-9fc55d4cc0ba7e20585c0b9e070619e19dbbda626ebcf0c01f8122ef9cfdb1d0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 119464,
+    "fileSize": 119454,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -2332,7 +2332,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "GeeSportsProvider",
     "description": "Watch Live TV channels & sports via GeeSports",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/GeeSportsProvider.cs3",
@@ -2905,14 +2905,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 59,
+    "version": 62,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 717421,
+    "fileSize": 727545,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -2921,7 +2921,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-96751c8af89b5cdfc4d10a3322a97d23163f795be684dc965343800fd2301a4f",
+    "fileHash": "sha256-b95081591b52371a69942d820a19085ff536fdea166ca0f4d8eb0b197cac0983",
     "repositoryName": "Raghav Repo"
   },
   {
@@ -2950,14 +2950,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
     "status": 1,
-    "version": 15,
+    "version": 18,
     "name": "Kdesa",
     "internalName": "Kdesa",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
-    "fileSize": 82527,
+    "fileSize": 92161,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -2967,7 +2967,7 @@
     ],
     "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
     "apiVersion": 1,
-    "fileHash": "sha256-f6390e16e3666b1ada77cad6419a2df69bc8ba6e69d37554d32308cb9baa2e22",
+    "fileHash": "sha256-587fa23ee4c8d92bba50767d7389c4725d1a36ca37d35d96a0eefa0f3a56da27",
     "repositoryName": "Raghav Repo"
   },
   {
@@ -3232,7 +3232,7 @@
       "Eclipsia"
     ],
     "description": "Live Sports Events",
-    "fileSize": 2999375,
+    "fileSize": 3002551,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -3240,7 +3240,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f422ce90bd94af40dad84ada6de11879d261692e3bd7215a7506c910249fc127",
+    "fileHash": "sha256-5a6812d1db4bf284ae3b2ea5ef66077bbad22480393e23897e162affd91131aa",
     "repositoryName": "Eclipsia"
   },
   {
@@ -4420,10 +4420,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/PlayZTVProvider/logo.jpg",
-    "fileHash": "sha256-c0c54adcfc1b90671377acec89a155a01b4c314316479e00f60cf721f96a934f",
+    "fileHash": "sha256-4a7ec94e922bbaee32f159d2cb6a514050fee550e6f4e50f521078d556e11429",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 121444,
+    "fileSize": 121435,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -4432,7 +4432,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 52,
+    "version": 53,
     "internalName": "PlayZTVProvider",
     "description": "Watch Live TV channels & sports via PlayZTV",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
@@ -4591,14 +4591,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
     "status": 1,
-    "version": 100,
+    "version": 101,
     "name": "RaghavAnime",
     "internalName": "RaghavAnime",
     "authors": [
       "raghav"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 735738,
+    "fileSize": 661560,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4608,20 +4608,20 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ad693967f00e3d81de237d7e714caab5eaac8d102cdd11778d4283d6a4453164",
+    "fileHash": "sha256-3190ebfb5a0a6d1da68af28ed1d333a57a249ed1e384926189c52f1ee0c4848a",
     "repositoryName": "Raghav Repo"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
     "status": 1,
-    "version": 51,
+    "version": 52,
     "name": "RaghavAnimeKitsu",
     "internalName": "RaghavAnimeKitsu",
     "authors": [
       "raghav"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 722820,
+    "fileSize": 648468,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4631,7 +4631,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7066ef0e2a0853e60352a5dc069afe75b4332736c66e84762cb8e2da9e7f1c28",
+    "fileHash": "sha256-5a2cfd258a845e8220b0700eb33a944c3f8792b5e365d38420f24407cf82c102",
     "repositoryName": "Raghav Repo"
   },
   {
@@ -4958,10 +4958,10 @@
   },
   {
     "iconUrl": "https://sportzxlive.com/wp-content/uploads/2026/04/cropped-logo-1-2048x1611-1-1024x806.png",
-    "fileHash": "sha256-0491ac9ab8d8e0e2dd2af458ce24ab648734d1b2fe1e95c4270e9c7fa14151f9",
+    "fileHash": "sha256-4bcd39cd4f6fd47b94020262cec06cb51b83420e2322df6e91ff49a98ce91215",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 125077,
+    "fileSize": 125057,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -4970,7 +4970,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 35,
+    "version": 36,
     "internalName": "SportzxProvider",
     "description": "Watch Live Sports Events via SportzX",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
@@ -5048,7 +5048,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 770,
+    "version": 771,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -5056,7 +5056,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2481642,
+    "fileSize": 2498514,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -5069,7 +5069,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-c7dff2aa874a7015b3e7bf3db67b837962e8e27b110bf375d66a94b23d6ff466",
+    "fileHash": "sha256-1d9c31290ec116bb7c2f9bad2c09147757fdbab46b6284ed9982d64516b188fb",
     "repositoryName": "Phisher Repo"
   },
   {
