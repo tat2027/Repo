@@ -1182,6 +1182,28 @@
     "repositoryName": "Phisher Repo"
   },
   {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BapPhim.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "BapPhim",
+    "internalName": "BapPhim",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Bắp Phim - Vietnamese movies, series & anime (4K, Vietsub, Thuyết Minh)",
+    "fileSize": 235505,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "vi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-c21fc04130c230de289ea6e7fe523e063cac28341c532ccfb950f2df2f4b0ef8",
+    "repositoryName": "Phisher Repo"
+  },
+  {
     "version": 1,
     "internalName": "BBLive",
     "name": "BB Live",
@@ -1272,6 +1294,28 @@
     "url": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/BingeCloud.cs3",
     "name": "BingeCloud",
     "repositoryName": "FLUMMOX Repo"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BlogDePelis.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "BlogDePelis",
+    "internalName": "BlogDePelis",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Blog de Pelis - Películas, series y anime en español",
+    "fileSize": 218643,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "es",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-af1a4f7124ebd4ae2a5523bace3ae1ed5baccb2d513b945593c52f1889620169",
+    "repositoryName": "Phisher Repo"
   },
   {
     "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Bollyflix.cs3",
@@ -1992,7 +2036,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1161044,
+    "fileSize": 1161105,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2001,7 +2045,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-39262555036a51610526f6084a68ab852ab3f70e1a0402d7331fd824d14e79c6",
+    "fileHash": "sha256-f3b4b88b3395e34e04993f4acdfbb6bc0c3c73a0a7d3c1e919587d7ca6bb4b75",
     "repositoryName": "Eclipsia"
   },
   {
@@ -5004,7 +5048,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 768,
+    "version": 770,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -5012,7 +5056,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2480220,
+    "fileSize": 2481642,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -5025,7 +5069,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-167021b6dd4bf37e2b89f90e73b6c14597e3e015ea687a2f7277d073083de914",
+    "fileHash": "sha256-c7dff2aa874a7015b3e7bf3db67b837962e8e27b110bf375d66a94b23d6ff466",
     "repositoryName": "Phisher Repo"
   },
   {
