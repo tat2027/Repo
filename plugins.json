@@ -5201,7 +5201,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 771,
+    "version": 773,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -5209,7 +5209,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2498514,
+    "fileSize": 2500733,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -5222,7 +5222,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-1d9c31290ec116bb7c2f9bad2c09147757fdbab46b6284ed9982d64516b188fb",
+    "fileHash": "sha256-0039117c98c8a3650900d921b85b92cc35089e518028aadff9cdb3a73f177e18",
     "repositoryName": "Phisher Repo"
   },
   {
@@ -6296,7 +6296,7 @@
   {
     "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronTV.cs3",
     "status": 1,
-    "version": 40,
+    "version": 41,
     "name": "XtronTV",
     "internalName": "XtronTV",
     "authors": [
@@ -6304,7 +6304,7 @@
       "parmod19"
     ],
     "description": "Ultimate hub for Indian Hindi Daily Soaps & Dramas",
-    "fileSize": 224168,
+    "fileSize": 224146,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -6312,7 +6312,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronTV.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d4b739bb91f3f34c30309be3d68307f99fa641b39522ff0d68f10939810ff307",
+    "fileHash": "sha256-91447e85664722b3529c79c047d7827ea5290c23130e1a98e07e63ad12320c2c",
     "repositoryName": "Xtron Repo"
   },
   {
