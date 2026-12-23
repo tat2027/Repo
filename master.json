@@ -1,6 +1,6 @@
 {
   "name": "Unified CloudStream Master Repository",
-  "description": "Auto-merged master repository with 200+ extensions (277 extensions from 12 repositories)",
+  "description": "Auto-merged master repository with 200+ extensions (287 extensions from 14 repositories)",
   "manifestVersion": 2,
   "iconUrl": "https://raw.githubusercontent.com/LagradOst/CloudStream-3/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
   "pluginLists": [
@@ -554,14 +554,14 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
       "status": 1,
-      "version": 16,
+      "version": 17,
       "name": "Animekhor",
       "internalName": "Animekhor",
       "authors": [
         "Phisher98"
       ],
       "description": "Anime and Movies includes (Donghuaword)",
-      "fileSize": 184198,
+      "fileSize": 196790,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "language": "zh",
       "tvTypes": [
@@ -570,7 +570,7 @@
       ],
       "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
       "apiVersion": 1,
-      "fileHash": "sha256-da9aa395022795b668d45f9ee92c21fc3891897ca76b6172d53f4921e89ec44c",
+      "fileHash": "sha256-34386a91e5250a3700aca13a95ad29c92f337909f023d6f312de3d21a3fea493",
       "repositoryName": "Phisher Repo"
     },
     {
@@ -1304,6 +1304,25 @@
       "repositoryName": "FLUMMOX Repo"
     },
     {
+      "iconUrl": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/master/BingedReview/icon.png",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/rockhero1234/cinephile",
+      "fileSize": 17968,
+      "status": 1,
+      "authors": [
+        "Dilip"
+      ],
+      "tvTypes": [
+        "Movie"
+      ],
+      "version": 3,
+      "internalName": "BingedReview",
+      "description": "Data about streaming and review",
+      "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/BingedReview.cs3",
+      "name": "BingedReview",
+      "repositoryName": "Cinephile"
+    },
+    {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BlogDePelis.cs3",
       "status": 1,
       "version": 1,
@@ -1600,6 +1619,27 @@
       "repositoryName": "CNC Repo (All Language)"
     },
     {
+      "iconUrl": "https://i.ibb.co/nMdxZgkR/8-CM3-5q-ARZYELDWg6-Erqfg-NYpo-Sdh-Yw-HRB5-CMhf-Vgg-Ygn-PMHCVYWQf-EEJMt9gwd6-EFP5t-LYgd-LAm-Zerm-KCX.png",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/rockhero1234/cinephile",
+      "fileSize": 33966,
+      "status": 1,
+      "language": "hi",
+      "authors": [
+        "Dilip"
+      ],
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 11,
+      "internalName": "Cinevood",
+      "description": "unstable right now but good regional content",
+      "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/Cinevood.cs3",
+      "name": "Cinevood",
+      "repositoryName": "Cinephile"
+    },
+    {
       "iconUrl": "https://cinevood.garden/cinevood-logo.webp",
       "fileHash": "sha256-55c38e454ddd436726245f731ba78b0846778002813f2d6a97bdbd40d5bd8462",
       "apiVersion": 1,
@@ -1793,6 +1833,29 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/DaddyLiveProvider.cs3",
       "name": "DaddyLiveProvider",
       "repositoryName": "CNC Repo (All Language)"
+    },
+    {
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.dailymotion.com&sz=%size%",
+      "jarFileSize": 49791,
+      "fileHash": "sha256-9036525a64e8b3c8fe04f94e9fe89a744c13d69af684ed0d2ad2a7eb0f332cd9",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/recloudstream/extensions",
+      "fileSize": 11472,
+      "status": 1,
+      "authors": [
+        "Luna712"
+      ],
+      "tvTypes": [
+        "Others"
+      ],
+      "version": 4,
+      "internalName": "DailymotionProvider",
+      "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/DailymotionProvider.jar",
+      "description": "Watch content from Dailymotion",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/DailymotionProvider.cs3",
+      "name": "DailymotionProvider",
+      "jarHash": "sha256-542c325f2e1e1f61db60952d161325b62ff58712b1b2020e6df50727fdd03bf2",
+      "repositoryName": "Cloudstream providers repository"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/DamiTVProvider.cs3",
@@ -2727,6 +2790,52 @@
       "apiVersion": 1,
       "fileHash": "sha256-d5c0a65994ab8f49df4ac52904c4b19ccffe82657d218fb022cd8e15b65c239d",
       "repositoryName": "Indflix"
+    },
+    {
+      "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+      "jarFileSize": 125513,
+      "fileHash": "sha256-54f3de560bebeff2e4a10d1163f6146313c59061d21c3a230125611f01b531eb",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/recloudstream/extensions",
+      "fileSize": 28037,
+      "status": 1,
+      "authors": [
+        "Luna712"
+      ],
+      "tvTypes": [
+        "Others"
+      ],
+      "version": 1,
+      "internalName": "InternetArchiveProvider",
+      "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InternetArchiveProvider.jar",
+      "description": "Watch content from the Internet Archive at archive.org",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InternetArchiveProvider.cs3",
+      "name": "InternetArchiveProvider",
+      "jarHash": "sha256-765f2f7664630c343420019ee86345451f5c950177b0f0319623282bde9bd58f",
+      "repositoryName": "Cloudstream providers repository"
+    },
+    {
+      "iconUrl": "https://www.google.com/s2/favicons?domain=invidious.io&sz=%size%",
+      "jarFileSize": 62289,
+      "fileHash": "sha256-a0a2ff7e8484f69118598d347458774935733399ba0f76ef0d4921886a7db4a9",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/recloudstream/extensions",
+      "fileSize": 13695,
+      "status": 1,
+      "authors": [
+        "Cloudburst"
+      ],
+      "tvTypes": [
+        "Others"
+      ],
+      "version": 9,
+      "internalName": "InvidiousProvider",
+      "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InvidiousProvider.jar",
+      "description": "Watch content from any invidious instance",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InvidiousProvider.cs3",
+      "name": "InvidiousProvider",
+      "jarHash": "sha256-d38e909bceba6c65c47a028a8aadfe83d09da976ffaef9cb2dd35a7c227b8453",
+      "repositoryName": "Cloudstream providers repository"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IPTVPlayer.cs3",
@@ -3860,6 +3969,28 @@
       "repositoryName": "Raghav Repo"
     },
     {
+      "iconUrl": "https://i.ibb.co/v4VNd4bf/mp4moviez-2025.png",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/rockhero1234/cinephile",
+      "fileSize": 13867,
+      "status": 1,
+      "language": "hi",
+      "authors": [
+        "salman731"
+      ],
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "NSFW"
+      ],
+      "version": 1,
+      "internalName": "Mp4Moviez",
+      "description": "Download Mp4Moviez free full movies, high quality movies, latest movies from Mp4Moviez. Mp4moviez is number one entertainment hollywood bollywood website and provide free Mp4moviez full movie download facility",
+      "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/Mp4Moviez.cs3",
+      "name": "Mp4Moviez",
+      "repositoryName": "Cinephile"
+    },
+    {
       "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/MultiMovies.cs3",
       "status": 1,
       "version": 35,
@@ -4920,6 +5051,28 @@
       "repositoryName": "CNC Repo (All Language)"
     },
     {
+      "iconUrl": "https://skymovieshd.mba/images/logo2.png",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/rockhero1234/cinephile",
+      "fileSize": 23971,
+      "status": 1,
+      "language": "en",
+      "authors": [
+        "Redowan"
+      ],
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "NSFW"
+      ],
+      "version": 1,
+      "internalName": "SkymoviesHD",
+      "description": "just testing",
+      "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/SkymoviesHD.cs3",
+      "name": "SkymoviesHD",
+      "repositoryName": "Cinephile"
+    },
+    {
       "version": 13,
       "internalName": "SmartTube",
       "name": "SmartTube",
@@ -5240,6 +5393,27 @@
       "apiVersion": 1,
       "fileHash": "sha256-5f5ea166594e0496070f8e9d042599c130a57ec76ec3a64987ebec46b15e1be6",
       "repositoryName": "Desi"
+    },
+    {
+      "iconUrl": "https://i.postimg.cc/FRwFFtyT/logo.png",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/rockhero1234/cinephile",
+      "fileSize": 14757,
+      "status": 1,
+      "language": "ta",
+      "authors": [
+        "Dilip"
+      ],
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "version": 3,
+      "internalName": "Tamilblasters",
+      "description": "Movies & Series",
+      "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/builds/Tamilblasters.cs3",
+      "name": "Tamilblasters",
+      "repositoryName": "Cinephile"
     },
     {
       "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/TamilDhoolProvider/icon.png",
@@ -5651,6 +5825,29 @@
       "apiVersion": 1,
       "fileHash": "sha256-3f0340f6fd70539055309099fb7d8ee464f96b75dca6c66bf1696e3f6fdc83f8",
       "repositoryName": "Raghav Repo"
+    },
+    {
+      "iconUrl": "https://www.google.com/s2/favicons?domain=twitch.tv&sz=%size%",
+      "jarFileSize": 56997,
+      "fileHash": "sha256-a7cc95f77bbd00a311d122201c63babe70b63fb398641fa28bf2b2c77346150a",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/recloudstream/extensions",
+      "fileSize": 15239,
+      "status": 1,
+      "authors": [
+        "CranberrySoup"
+      ],
+      "tvTypes": [
+        "Live"
+      ],
+      "version": 2,
+      "internalName": "TwitchProvider",
+      "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/TwitchProvider.jar",
+      "description": "Watch livestreams from Twitch",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/TwitchProvider.cs3",
+      "name": "TwitchProvider",
+      "jarHash": "sha256-88086809ed6ccc21cca611ce2ba4f2563b1082486ffda3daa6350da9126b548b",
+      "repositoryName": "Cloudstream providers repository"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TwoDHive.cs3",
@@ -6125,6 +6322,31 @@
       "apiVersion": 1,
       "fileHash": "sha256-d4b739bb91f3f34c30309be3d68307f99fa641b39522ff0d68f10939810ff307",
       "repositoryName": "Xtron Repo"
+    },
+    {
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/3840px-YouTube_full-color_icon_%282017%29.svg.png",
+      "jarFileSize": 46472,
+      "fileHash": "sha256-a246eb1584cec9e69ba8c50136b9e8dc11a2fc0ab225710c31ad66c2ec4f4efe",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/recloudstream/extensions",
+      "fileSize": 13152,
+      "status": 1,
+      "authors": [
+        "KaifTaufiq"
+      ],
+      "tvTypes": [
+        "Other",
+        "Live",
+        "TvSeries"
+      ],
+      "version": 1,
+      "internalName": "YoutubeProvider",
+      "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/YoutubeProvider.jar",
+      "description": "Watch Youtube in Cloudstream",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/YoutubeProvider.cs3",
+      "name": "YoutubeProvider",
+      "jarHash": "sha256-0d83e79f196464e50b8b1aa4c13683b2428fc3556651a0d190981c1149b3ea41",
+      "repositoryName": "Cloudstream providers repository"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3",
