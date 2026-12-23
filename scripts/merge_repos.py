@@ -67,6 +67,14 @@ DEFAULT_REPOSITORIES = [
     {
         "name": "Desi",
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json"
+    },
+    {
+        "name": "Cloudstream providers repository",
+        "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json"
+    },
+    {
+        "name": "Cinephile",
+        "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/builds/repo.json"
     }
 ]
 
