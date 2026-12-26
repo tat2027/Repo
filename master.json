@@ -1641,10 +1641,10 @@
     },
     {
       "iconUrl": "https://cinevood.garden/cinevood-logo.webp",
-      "fileHash": "sha256-55c38e454ddd436726245f731ba78b0846778002813f2d6a97bdbd40d5bd8462",
+      "fileHash": "sha256-4b1dd55c29968b1df58fea0c90134b64a8fb921234996c65540befb8245253e7",
       "apiVersion": 1,
       "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "fileSize": 120482,
+      "fileSize": 123628,
       "status": 1,
       "language": "hi",
       "authors": [
@@ -1654,7 +1654,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 9,
+      "version": 10,
       "internalName": "CineVoodProvider",
       "description": "Bollywood, Hollywood, Hindi dubbed and South movies & series from CineVood",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CineVoodProvider.cs3",
@@ -1905,23 +1905,23 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
       "status": 1,
-      "version": 21,
+      "version": 22,
       "name": "Desicinemas",
       "internalName": "Desicinemas",
       "authors": [
         "Phisher98"
       ],
       "description": "Contains BollyZone",
-      "fileSize": 214683,
+      "fileSize": 224608,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
       "language": "hi",
       "tvTypes": [
         "Movie",
         "TvSeries"
       ],
-      "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://desicinemas.to&size=%size%",
+      "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.desicinemas.si&size=%size%",
       "apiVersion": 1,
-      "fileHash": "sha256-8da6401ca3d29b8afb5679bc49a2fa22957a34f3abfe3e24fea223bc25ab3ec7",
+      "fileHash": "sha256-161e481a9b9f159bb0251df12d8368da2d5dda20c5ac86605d8f93aac2e99c24",
       "repositoryName": "Phisher Repo"
     },
     {
@@ -3696,10 +3696,10 @@
     },
     {
       "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
-      "fileHash": "sha256-278fd9c744f70f0940a7f204cea7a366922c8682a04d8d9d759d7a288167cb35",
+      "fileHash": "sha256-27e7db37323d93cf5207b71c5ed93ce1814e138dc6dcd9bc72aa52772aa27bb4",
       "apiVersion": 1,
       "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "fileSize": 94089,
+      "fileSize": 96452,
       "status": 1,
       "language": "ta",
       "authors": [
@@ -3709,7 +3709,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 57,
+      "version": 58,
       "internalName": "MovieBoxProvider",
       "description": "Multi Language Movies and Series Provider",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProvider.cs3",
@@ -3718,10 +3718,10 @@
     },
     {
       "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
-      "fileHash": "sha256-3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
+      "fileHash": "sha256-fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1",
       "apiVersion": 1,
       "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "fileSize": 91776,
+      "fileSize": 94001,
       "status": 1,
       "language": "ta",
       "authors": [
@@ -3731,7 +3731,7 @@
         "Movie",
         "TvSeries"
       ],
-      "version": 59,
+      "version": 60,
       "internalName": "MovieBoxProviderIN",
       "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
@@ -3762,10 +3762,10 @@
     },
     {
       "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/movielinkbd.webp",
-      "fileHash": "sha256-0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64",
+      "fileHash": "sha256-a160fa55c9e12848527a7f96ce1e39de8bd1c6acf82d80b94d88c5f4340c9c5d",
       "apiVersion": 1,
       "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "fileSize": 64686,
+      "fileSize": 64843,
       "status": 1,
       "language": "bn",
       "authors": [
@@ -3777,7 +3777,7 @@
         "AnimeMovie",
         "AsianDrama"
       ],
-      "version": 29,
+      "version": 30,
       "internalName": "MovieLinkBDProvider",
       "description": "MovieLinkBD - Largest Movie Download Site in Bangladesh",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
@@ -5738,22 +5738,22 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
       "status": 1,
-      "version": 6,
+      "version": 7,
       "name": "ToonTales",
       "internalName": "ToonTales",
       "authors": [
         "Phisher98"
       ],
       "description": "ToonTales",
-      "fileSize": 184560,
+      "fileSize": 192134,
       "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-      "language": "hi",
+      "language": "en",
       "tvTypes": [
         "Cartoon"
       ],
-      "iconUrl": "https://www.toontales.net/wp-content/themes/toontales/images/logo.png",
+      "iconUrl": "https://www.toontales.net/icon-512.png",
       "apiVersion": 1,
-      "fileHash": "sha256-6f9aefc70cc76b9ae4ff468cd76f4258c9fc9aab0ef2915fc95a48e52a3bf0ee",
+      "fileHash": "sha256-3b3bf48306bc2dd52dac8e097799539cddf55666b73e050db6ccfedf368dbc86",
       "repositoryName": "Phisher Repo"
     },
     {
@@ -6036,10 +6036,10 @@
     },
     {
       "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/VegaMovies/icon.jpg",
-      "fileHash": "sha256-9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b",
+      "fileHash": "sha256-424363ea78254144ddf48b0c2cc93f0bbc582fd06bd491c82d8772c2ffd6f5db",
       "apiVersion": 1,
       "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "fileSize": 63242,
+      "fileSize": 64104,
       "status": 1,
       "language": "hi",
       "authors": [
@@ -6052,7 +6052,7 @@
         "AsianDrama",
         "Anime"
       ],
-      "version": 3,
+      "version": 4,
       "internalName": "VegaMoviesProvider",
       "description": "VegaMovies and Rogmovies: Bollywood, Hollywood, dubbed movies, series, anime and K-dramas",
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3",
