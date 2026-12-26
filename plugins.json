@@ -568,14 +568,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
     "status": 1,
-    "version": 16,
+    "version": 17,
     "name": "Animenosub",
     "internalName": "Animenosub",
     "authors": [
       "Phisher98"
     ],
     "description": "Anime and Movies",
-    "fileSize": 232500,
+    "fileSize": 318409,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -585,7 +585,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-2fccf33ecc36e1f4f8da3cc8e8e3fec494d3195cc01353cc165e45dde9a40f39",
+    "fileHash": "sha256-f0c3f28961343df5524e11a80b2f1e96ada3a5743eb63553a514d2cc4df3f2f8",
     "repositoryName": "Phisher Repo"
   },
   {
@@ -2116,14 +2116,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
     "status": 1,
-    "version": 22,
+    "version": 24,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1166099,
+    "fileSize": 1157552,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2132,20 +2132,20 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9105d0945e76923fa7ff9242f2e7185df8635b746cd1408e63c201d01b241afd",
+    "fileHash": "sha256-433efed1e0584f3ea1a7fa733a979513f5a8f5381b88c00f535eb8869d71e8b6",
     "repositoryName": "Eclipsia"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
     "status": 1,
-    "version": 15,
+    "version": 17,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1090234,
+    "fileSize": 1097177,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2157,29 +2157,51 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f79309e343ba91a88801b25a09d7dd39eed9e82d9e30f1f4d1300f85b8673015",
+    "fileHash": "sha256-c4f75aec50d2e8eaacee4809a78aa3471e77ec29325e63fc9904f03e2f575b84",
     "repositoryName": "Eclipsia"
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/eclipsiaarchive.cs3",
     "status": 1,
-    "version": 13,
-    "name": "EclipsiaBDIX",
-    "internalName": "EclipsiaBDIX",
+    "version": 11,
+    "name": "EclipsiaArchive",
+    "internalName": "EclipsiaArchive",
     "authors": [
       "Eclipsia"
     ],
-    "description": "Bangladesh Only",
-    "fileSize": 924616,
+    "description": "Internet Archive & WikiMedia",
+    "fileSize": 806390,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-archive.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5efd78add5c7efae5b71d4f17436da03449b8a1b3d6d975aa5221cee35c869ca",
+    "repositoryName": "Eclipsia"
+  },
+  {
+    "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
+    "status": 1,
+    "version": 14,
+    "name": "EclipsiaBDIX",
+    "internalName": "EclipsiaBDIX",
+    "authors": [
+      "Eclipsia"
+    ],
+    "description": "Bangladesh Only",
+    "fileSize": 923912,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "bn",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ab15053b0d4db9b348c9fe354804121e5fbbae5fa3a6b2443bea604790cc27d1",
+    "fileHash": "sha256-a2254e7b83efc9eefba97727e5ddd3331eb7c7ac8d15c0dba6a29d7a84d47839",
     "repositoryName": "Eclipsia"
   },
   {
@@ -2271,14 +2293,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Film4K.cs3",
     "status": 1,
-    "version": 25,
+    "version": 26,
     "name": "Film4K",
     "internalName": "Film4K",
     "authors": [
       "Phisher98"
     ],
     "description": "Film4K - movies and series with HLS streams, Vietnamese dub and subtitles",
-    "fileSize": 350921,
+    "fileSize": 351469,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "vi",
     "tvTypes": [
@@ -2287,7 +2309,7 @@
     ],
     "iconUrl": "https://fiml4k.fun/apple-touch-icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-62a60278485f9437287ebbb40acdfa23a32d5c6faab94a4840e78a74e9ccdf9b",
+    "fileHash": "sha256-c4159129be142aadc380b73b1e3de831be1918b55ff592dd8a4f29b28f4d9d50",
     "repositoryName": "Phisher Repo"
   },
   {
@@ -3038,14 +3060,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 65,
+    "version": 66,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 745814,
+    "fileSize": 754167,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -3054,7 +3076,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-4ce4bc64e233b57c67d8cbd7a5e3d6f341b45dccc4953101e5f2af88daf276e9",
+    "fileHash": "sha256-def5736050fe35afd1e568ceb0d5a001a7aa3f1e75e168b4f83bc431420883ee",
     "repositoryName": "Raghav Repo"
   },
   {
@@ -3365,7 +3387,7 @@
       "Eclipsia"
     ],
     "description": "Live Sports Events",
-    "fileSize": 3002551,
+    "fileSize": 3002517,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -3373,7 +3395,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5a6812d1db4bf284ae3b2ea5ef66077bbad22480393e23897e162affd91131aa",
+    "fileHash": "sha256-84613c7567bbab691833234e98962ec678ac6b3f25c12d05b6381f827fc34a7b",
     "repositoryName": "Eclipsia"
   },
   {
@@ -4148,14 +4170,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
     "status": 1,
-    "version": 23,
+    "version": 25,
     "name": "NetNaija",
     "internalName": "NetNaija",
     "authors": [
       "raghav"
     ],
     "description": "NetNaija - Watch Movies, TV Series, Anime, bollywood, Korean & Hollywood. HD streaming with multi-language.",
-    "fileSize": 102028,
+    "fileSize": 113647,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4167,20 +4189,20 @@
     ],
     "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-97d38b409dad111f1afc2df805550e31a2292b406a0385a11201a11b6d621c2b",
+    "fileHash": "sha256-c1c57f05038a626b22d1d1fbf577b5cb2b037d85107fdea9ad606ecc920f4a65",
     "repositoryName": "Raghav Repo"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija-box.cs3",
     "status": 1,
-    "version": 8,
+    "version": 10,
     "name": "NetNaija-box",
     "internalName": "NetNaija-box",
     "authors": [
       "raghav"
     ],
     "description": "NetNaija-box - Multi Language Movies, Series and Live Sports. HD streaming with multiple dubs and subtitles.",
-    "fileSize": 157459,
+    "fileSize": 162834,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4190,7 +4212,7 @@
     ],
     "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b489cdcfbd52a9fa0fcf440d3d44e3d3fdb38ccab9766f95b8118fb4e1b2e822",
+    "fileHash": "sha256-c79ef89d35aaf4bd27868d61969ddfffbceef90a2ef1040883baf2ba00483102",
     "repositoryName": "Raghav Repo"
   },
   {
@@ -4769,14 +4791,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
     "status": 1,
-    "version": 105,
+    "version": 106,
     "name": "RaghavAnime",
     "internalName": "RaghavAnime",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 677993,
+    "fileSize": 681888,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4786,20 +4808,20 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2c86a418ea3c6ce8eb1de83e854c93be9a94ae755e008d607577f724c8111324",
+    "fileHash": "sha256-985ff0d171dbbf98dbafd8fa536b5e904ec9c27a9d68e5017265ef7a44672995",
     "repositoryName": "Raghav Repo"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
     "status": 1,
-    "version": 56,
+    "version": 57,
     "name": "RaghavAnimeKitsu",
     "internalName": "RaghavAnimeKitsu",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 666031,
+    "fileSize": 672921,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4809,7 +4831,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c1890524a1b9145ae473a2e5ca1e46a0c8791d8c4b9aa49424128e2a81bba77a",
+    "fileHash": "sha256-d1e0b91d9c6d2be034a58093268062fa59a41f9267a1467f74014dac97f40212",
     "repositoryName": "Raghav Repo"
   },
   {
@@ -5635,14 +5657,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
     "status": 1,
-    "version": 13,
+    "version": 14,
     "name": "ToonHub",
     "internalName": "ToonHub",
     "authors": [
       "Phisher98"
     ],
     "description": "ToonHub4u Multi Language",
-    "fileSize": 197986,
+    "fileSize": 292398,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -5650,9 +5672,9 @@
       "Anime",
       "Cartoon"
     ],
-    "iconUrl": "https://toonhub4u.co/wp-content/uploads/2024/02/Untitled.png",
+    "iconUrl": "https://toonhub4u.live/wp-content/uploads/2024/02/cropped-cropped-TOONHUB4U-192x192.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-c7cdb8a2075bbb75bb9862afd7000305d676965a280fc67739a4f59e74831b31",
+    "fileHash": "sha256-7cafcfca191c7abba7fb1b2035d9e3f07121ae9d09d0d6aff6ce4b51f45da458",
     "repositoryName": "Phisher Repo"
   },
   {
@@ -5774,22 +5796,22 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
     "status": 1,
-    "version": 6,
+    "version": 7,
     "name": "Topcartoons",
     "internalName": "Topcartoons",
     "authors": [
       "Phisher98"
     ],
     "description": "Top Cartoon",
-    "fileSize": 184607,
+    "fileSize": 187982,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
       "Cartoon"
     ],
-    "iconUrl": "https://www.topcartoons.tv/wp-content/uploads/logo.png",
+    "iconUrl": "https://www.topcartoons.tv/img/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9122302258f7c25c8c470d7c3711847b5390fa94f7b0455ae5dea2a6c93c3e21",
+    "fileHash": "sha256-4c07680c14a2cd0bdd4872099649b01c799a6ad88d61d5ec60c678c9e619fd65",
     "repositoryName": "Phisher Repo"
   },
   {
@@ -6299,14 +6321,14 @@
   {
     "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlay.cs3",
     "status": 1,
-    "version": 29,
+    "version": 30,
     "name": "XtronPlay",
     "internalName": "XtronPlay",
     "authors": [
       "Xtron"
     ],
     "description": "All-in-One Premium Stream Engine for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-    "fileSize": 211188,
+    "fileSize": 211184,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -6315,20 +6337,20 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-719538bcfb3ad7ea7300d48a0c9b2054befe493e9580ac7f3961710fd9ece022",
+    "fileHash": "sha256-3b8bdc99d0ce52c1057197a707ff678f33940f0b4412a5c523f65037687394a7",
     "repositoryName": "Xtron Repo"
   },
   {
     "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlayMobile.cs3",
     "status": 1,
-    "version": 24,
+    "version": 25,
     "name": "XtronPlayMobile",
     "internalName": "XtronPlayMobile",
     "authors": [
       "Xtron"
     ],
     "description": "Premium Stream Engine (Mobile Version) for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-    "fileSize": 197595,
+    "fileSize": 197598,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -6337,7 +6359,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlayM.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f7c39b50cd6e539511822898ed31603e2bb764d1a8ccb14880ad7b97173f8cc7",
+    "fileHash": "sha256-0324d61e1ea6ddcdaa7bf960291fe87cd3e7170e1159f455f99d8ccf33f03999",
     "repositoryName": "Xtron Repo"
   },
   {
