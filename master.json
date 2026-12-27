@@ -1,6 +1,6 @@
 {
   "name": "Unified CloudStream Master Repository",
-  "description": "Auto-merged master repository with 200+ extensions (290 extensions from 14 repositories)",
+  "description": "Auto-merged master repository with 200+ extensions (291 extensions from 14 repositories)",
   "manifestVersion": 2,
   "iconUrl": "https://raw.githubusercontent.com/LagradOst/CloudStream-3/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
   "pluginLists": [
@@ -1145,6 +1145,29 @@
       "repositoryName": "Desi"
     },
     {
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AryPlus.cs3",
+      "status": 1,
+      "version": 1,
+      "name": "AryPlus",
+      "internalName": "AryPlus",
+      "authors": [
+        "Faisal"
+      ],
+      "description": "ARY PLUS :- Pakistani Urdu Daramas",
+      "fileSize": 65615,
+      "repositoryUrl": "https://github.com/Faisal0786/Desi",
+      "language": "ur",
+      "tvTypes": [
+        "TvSeries",
+        "Movie",
+        "Live"
+      ],
+      "iconUrl": "https://aryplus.tv/favicon.ico",
+      "apiVersion": 1,
+      "fileHash": "sha256-05fa2bdb10e9dae3a37ae34b2e1af94736655a6f3045f1af0faace4e5883a7b7",
+      "repositoryName": "Desi"
+    },
+    {
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AsiaFlix.cs3",
       "status": 1,
       "version": 1,
@@ -1577,12 +1600,14 @@
     {
       "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CineStream.cs3",
       "status": 1,
+      "version": 487,
       "name": "CineStream",
       "internalName": "CineStream",
       "authors": [
         "megix"
       ],
       "description": "One stop solution for Movies, Series, Anime, AsianDrama and Torrents",
+      "fileSize": 695013,
       "repositoryUrl": "https://github.com/SaurabhKaperwan/CSX",
       "language": "en",
       "tvTypes": [
@@ -1594,7 +1619,8 @@
       ],
       "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/CineStream/icon.png",
       "apiVersion": 1,
-      "repositoryName": "Xtron Repo"
+      "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b",
+      "repositoryName": "CSX (Megix)"
     },
     {
       "iconUrl": "https://modapk.world/wp-content/uploads/2025/11/Et-90x90.png",
@@ -4131,26 +4157,26 @@
       "repositoryName": "AllForU"
     },
     {
-      "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
+      "iconUrl": "https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/refs/heads/master/Netmirror/logo.jpeg",
+      "fileHash": "sha256-42595f34da064c2988205f996cc53884ffdb2669b095f42a87d75ca66044d30b",
+      "apiVersion": 1,
+      "repositoryUrl": "https://github.com/Sushan64/NetMirror-Extension",
+      "fileSize": 55746,
       "status": 1,
-      "version": 12,
-      "name": "NetMirror",
-      "internalName": "NetMirror",
+      "language": "hi",
       "authors": [
-        "Eclipsia"
+        "Sushan64"
       ],
-      "description": "Netflix, Prime Video, Disney+ & more",
-      "fileSize": 795712,
-      "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
-      "language": "en",
       "tvTypes": [
         "Movie",
         "TvSeries"
       ],
-      "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
-      "apiVersion": 1,
-      "fileHash": "sha256-4027a515a7b1208961d82fbd2102fcfeabc14e366ca6e21cb131d469e091355f",
-      "repositoryName": "Eclipsia"
+      "version": 47,
+      "internalName": "Netmirror",
+      "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+      "url": "https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/builds/Netmirror.cs3",
+      "name": "Netmirror",
+      "repositoryName": "NetMirror"
     },
     {
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/NetMovie.cs3",
@@ -5187,25 +5213,26 @@
       "repositoryName": "CNC Repo (All Language)"
     },
     {
-      "iconUrl": "https://sportzxlive.com/wp-content/uploads/2026/04/cropped-logo-1-2048x1611-1-1024x806.png",
-      "fileHash": "sha256-4bcd39cd4f6fd47b94020262cec06cb51b83420e2322df6e91ff49a98ce91215",
+      "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/sportzx.jpg",
       "apiVersion": 1,
-      "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "fileSize": 125057,
+      "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+      "fileSize": 110479,
       "status": 1,
-      "language": "ta",
+      "language": "en",
       "authors": [
-        "NivinCNC"
+        "Shakzz"
       ],
       "tvTypes": [
-        "Live"
+        "Live",
+        "Movie",
+        "TvSeries"
       ],
-      "version": 36,
+      "version": 38,
       "internalName": "SportzxProvider",
-      "description": "Watch Live Sports Events via SportzX",
-      "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
+      "description": "SportzX live sports and match highlights.",
+      "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/SportzxProvider.cs3",
       "name": "SportzxProvider",
-      "repositoryName": "CNC Repo (All Language)"
+      "repositoryName": "Shakzz Repo"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
