@@ -2150,14 +2150,14 @@
     {
       "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
       "status": 1,
-      "version": 25,
+      "version": 26,
       "name": "Eclipsia",
       "internalName": "Eclipsia",
       "authors": [
         "Eclipsia"
       ],
       "description": "Curated collection of Providers",
-      "fileSize": 1157499,
+      "fileSize": 1162961,
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "language": "en",
       "tvTypes": [
@@ -2166,20 +2166,20 @@
       ],
       "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
       "apiVersion": 1,
-      "fileHash": "sha256-cf281a4cbaddf0c19e42e6c37916b0a086fbcff43e8b51fe5b0ac977661b9d89",
+      "fileHash": "sha256-cddbc6a0df399b4332d03ab95b1de2c4880ae130cc2d9d4dedadb39a7790ca64",
       "repositoryName": "Eclipsia"
     },
     {
       "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
       "status": 1,
-      "version": 18,
+      "version": 20,
       "name": "EclipsiaAnime",
       "internalName": "EclipsiaAnime",
       "authors": [
         "Eclipsia"
       ],
       "description": "AniList & Kitsu Catalog with Anime Providers",
-      "fileSize": 1117764,
+      "fileSize": 1127315,
       "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
       "language": "en",
       "tvTypes": [
@@ -2191,7 +2191,7 @@
       ],
       "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
       "apiVersion": 1,
-      "fileHash": "sha256-ddb9205158ce10051b69b0dcf3ef94632c307bef84a09ab140a6fa138cbaab1b",
+      "fileHash": "sha256-b79ac89269766338df11492c8cb5e8341f7b922b53a9e5e8b5d52fe36abefc8d",
       "repositoryName": "Eclipsia"
     },
     {
