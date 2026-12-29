@@ -2142,14 +2142,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
     "status": 1,
-    "version": 28,
+    "version": 29,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1170863,
+    "fileSize": 1170891,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -2158,7 +2158,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6620421944266720fc2606ab9f37d0a92b562975b04eaae2a45c3e5c9d60c05c",
+    "fileHash": "sha256-5fb9c5e31cc2ea5eaefb8c71578632583fd3c9e09a36a0a17a238ea0bd3becca",
     "repositoryName": "Eclipsia"
   },
   {
@@ -2833,14 +2833,14 @@
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
     "status": 1,
-    "version": 151,
+    "version": 152,
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
       "Indflix"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-    "fileSize": 557364,
+    "fileSize": 554255,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -2850,7 +2850,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d5c0a65994ab8f49df4ac52904c4b19ccffe82657d218fb022cd8e15b65c239d",
+    "fileHash": "sha256-9b3fecc83c3ca3e410ac975ad64cf965015b68bc289a514d070effad09d5b265",
     "repositoryName": "Indflix"
   },
   {
@@ -3084,14 +3084,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 67,
+    "version": 69,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 760235,
+    "fileSize": 770604,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -3100,7 +3100,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-cb8a4001b848e953f3a017147db51915d8bddf6b81f62c65a9439632feda6c73",
+    "fileHash": "sha256-8d07cf6322bddf25027c97876e36513aaec7d58127468e119363631d5e27da37",
     "repositoryName": "Raghav Repo"
   },
   {
