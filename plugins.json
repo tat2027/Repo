@@ -2856,14 +2856,14 @@
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
     "status": 1,
-    "version": 152,
+    "version": 153,
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
       "Indflix"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-    "fileSize": 554255,
+    "fileSize": 519037,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -2873,7 +2873,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9b3fecc83c3ca3e410ac975ad64cf965015b68bc289a514d070effad09d5b265",
+    "fileHash": "sha256-5a2281d4986de7a884a3d1d126cbf3ef51aeef80851c26038bbce353badbe95b",
     "repositoryName": "Indflix"
   },
   {
